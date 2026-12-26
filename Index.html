@@ -1,0 +1,1581 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#7a3b1e"><title>Bonjour Empire — Private Alpha 1.1 — Learning-First</title>
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAFdklEQVR4nO3dMVLcShRG4cblnB2QETgjJxwW5BQIXAQUqRdk9kDmgFWQEzhQ1dR4NGik/rv73tt9vuy9soyke2hpxDC+eLi9SkCub9Y7gNgICBICgoSAICEgSAgIEgKChIAgISBICAgSAoKEgCAhIEgICJLv1juQnl/frHchsMfdje0OXJi8H4hoKmnfU9OA6KaNlhk1Coh0TDQoqXpApGOuakZ1X4VRjwdVp1BrBSIdh2osRVVWIOrxqcZcygdEPZ4Vn07hgKjHv7IzKhkQ9URRcFLFAqKeWErNq0xA1BNRkakVCIh64tJnpwYUvZ7H3U3G05G8rZQN6xEnOPT7gfaz3DTUvK2UDT2TAgq9/BxNceVQ87ZSNmxAmWN+QKHrSbn7n33Uzk9X9u4NfQmDLjMg599PKx0dxcrLSt5WyoZt5M2UFQiSnID6WH4wlzFZViBIRg+I2yDR5oC4fvVt63xHX4EgIiBICAiSbQFxAzSCTVNmBYKEgCAhIEgICBICgmT0gI5+mLDyBUjeVsqGbo0eEEQEBAkBQTJ0QNwA6YYOCLpxA8r+1dKWX84/+w8ab2lhigsXlLytlA0DGWgFop4aBgroK/yKqmKggE5O7uw487ZSNoxloIDSbH4rx5m3lbJhIGPdRP/c/Vj4z61/ye/Xv2f/cJfRHOozoLwySn2VNWF1o4eA2uSy3nx/Ok4qakDeoll2uLedxRQsoFjdnLTpFsq/GAF10M1cHyV5D6jLdI5Mxxg0I78BjZDOoaAZOX2QOFo9e+EO3GNA4U5iWbEO311AsU5fJYFOgruAEAsBQUJAkLgLKNzr2BoCnQR3AaVQp6+GWIfvMaCPl+unu0/rvbDxdPf58XJtvRcb+H0SPTX064/fPSwr6PeMu/Ecff+NkNE8nY+X68v7d5Od2SrGYPanuKeS1iw5C5czJ4UFm0cHJa28VJ29E5r+gHlGPYzBf0z17m/MM/J+6teYj8c2qfa3w4YZ9RDQ3FcjLBuWt9dNJrfefQb0FW8jL659Qx4fJELR+DkkAXWoZUME1KdmDREQJGPdRAd1dF+8cnVpc0PNCuTa5f37PIKT//OkBhcyAvJruRLzH2JMCMipNX14aIiAYjvbUO2rGAGFZ7sOERAkBNS/qlcxAuqB4VWMgCAhIEgICBICgoSAICEgSAgIEgLqgeHnMRBQ/6o+ZiQgSAgoPNvPEyKg2M7WU/vHZATk1Jp1xcNnmRGQX8t9eKgn8Ws9zp382I316TR4mwcBBZC32LR5kxCXMEgIqE/N3qNIQB1q+Q5XAuoNHzCFfO3fXU9A/eBDNpGJj/lFJvPPVyAgp6Yy+KcOIHFSyQJuoiEhIEjcBeR/0W4g0ElwFxBiISBIPAYUaAGvIdbhewwoRTuJBYU7cKcBpYCnUhfxkP0GlGKe0GxBD9Z1QCnsad0q7mEG+FHG/uQ6+UWWguJ2sxcgoL0OTnd/vF/C4BwBQUJAkBAQJAQECQFBQkCQWD4HetzdGH716J5f36x3ISVWIIgICBICgoSAINkWELe9I9g0ZVYgSAgIEsvnQE6eZEDBCoT/bL3N3RwQ99E4xAoESU5ALEK9ypgsKxAkBARJZkBcxfqTN1NWIKQkrAj5AbEIIYkrEA31QZkjl7DRiauAGhCL0OAKrEA0FJc+uzKXMBqKqMjUit0D0VAspeZV8iaahqIoOKnCr8JoyL+yMyr/Mp6GPCs+nYuH26uyf+OEt6t6U+kbu1ZAEzJyot5loW5AiYas1b6jqB7QhIxMNLgfbRTQhIzaaPk6pmlAe5RUg8nrX5uADhGTwvyhiX1ACI33A0FCQJAQECQEBAkBQUJAkBAQJAQECQFBQkCQEBAkBAQJAUHyDxOKy9PJP0GqAAAAAElFTkSuQmCC">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAFdklEQVR4nO3dMVLcShRG4cblnB2QETgjJxwW5BQIXAQUqRdk9kDmgFWQEzhQ1dR4NGik/rv73tt9vuy9soyke2hpxDC+eLi9SkCub9Y7gNgICBICgoSAICEgSAgIEgKChIAgISBICAgSAoKEgCAhIEgICJLv1juQnl/frHchsMfdje0OXJi8H4hoKmnfU9OA6KaNlhk1Coh0TDQoqXpApGOuakZ1X4VRjwdVp1BrBSIdh2osRVVWIOrxqcZcygdEPZ4Vn07hgKjHv7IzKhkQ9URRcFLFAqKeWErNq0xA1BNRkakVCIh64tJnpwYUvZ7H3U3G05G8rZQN6xEnOPT7gfaz3DTUvK2UDT2TAgq9/BxNceVQ87ZSNmxAmWN+QKHrSbn7n33Uzk9X9u4NfQmDLjMg599PKx0dxcrLSt5WyoZt5M2UFQiSnID6WH4wlzFZViBIRg+I2yDR5oC4fvVt63xHX4EgIiBICAiSbQFxAzSCTVNmBYKEgCAhIEgICBICgmT0gI5+mLDyBUjeVsqGbo0eEEQEBAkBQTJ0QNwA6YYOCLpxA8r+1dKWX84/+w8ab2lhigsXlLytlA0DGWgFop4aBgroK/yKqmKggE5O7uw487ZSNoxloIDSbH4rx5m3lbJhIGPdRP/c/Vj4z61/ye/Xv2f/cJfRHOozoLwySn2VNWF1o4eA2uSy3nx/Ok4qakDeoll2uLedxRQsoFjdnLTpFsq/GAF10M1cHyV5D6jLdI5Mxxg0I78BjZDOoaAZOX2QOFo9e+EO3GNA4U5iWbEO311AsU5fJYFOgruAEAsBQUJAkLgLKNzr2BoCnQR3AaVQp6+GWIfvMaCPl+unu0/rvbDxdPf58XJtvRcb+H0SPTX064/fPSwr6PeMu/Ecff+NkNE8nY+X68v7d5Od2SrGYPanuKeS1iw5C5czJ4UFm0cHJa28VJ29E5r+gHlGPYzBf0z17m/MM/J+6teYj8c2qfa3w4YZ9RDQ3FcjLBuWt9dNJrfefQb0FW8jL659Qx4fJELR+DkkAXWoZUME1KdmDREQJGPdRAd1dF+8cnVpc0PNCuTa5f37PIKT//OkBhcyAvJruRLzH2JMCMipNX14aIiAYjvbUO2rGAGFZ7sOERAkBNS/qlcxAuqB4VWMgCAhIEgICBICgoSAICEgSAgIEgLqgeHnMRBQ/6o+ZiQgSAgoPNvPEyKg2M7WU/vHZATk1Jp1xcNnmRGQX8t9eKgn8Ws9zp382I316TR4mwcBBZC32LR5kxCXMEgIqE/N3qNIQB1q+Q5XAuoNHzCFfO3fXU9A/eBDNpGJj/lFJvPPVyAgp6Yy+KcOIHFSyQJuoiEhIEjcBeR/0W4g0ElwFxBiISBIPAYUaAGvIdbhewwoRTuJBYU7cKcBpYCnUhfxkP0GlGKe0GxBD9Z1QCnsad0q7mEG+FHG/uQ6+UWWguJ2sxcgoL0OTnd/vF/C4BwBQUJAkBAQJAQECQFBQkCQWD4HetzdGH716J5f36x3ISVWIIgICBICgoSAINkWELe9I9g0ZVYgSAgIEsvnQE6eZEDBCoT/bL3N3RwQ99E4xAoESU5ALEK9ypgsKxAkBARJZkBcxfqTN1NWIKQkrAj5AbEIIYkrEA31QZkjl7DRiauAGhCL0OAKrEA0FJc+uzKXMBqKqMjUit0D0VAspeZV8iaahqIoOKnCr8JoyL+yMyr/Mp6GPCs+nYuH26uyf+OEt6t6U+kbu1ZAEzJyot5loW5AiYas1b6jqB7QhIxMNLgfbRTQhIzaaPk6pmlAe5RUg8nrX5uADhGTwvyhiX1ACI33A0FCQJAQECQEBAkBQUJAkBAQJAQECQFBQkCQEBAkBAQJAUHyDxOKy9PJP0GqAAAAAElFTkSuQmCC"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#2b1a12;color:#2b1a12}
+#app{position:fixed;inset:0}#game{position:absolute;inset:0;width:100%;height:100%;touch-action:none;display:block}
+button{font:inherit;border:0;border-radius:14px;padding:10px 14px;background:#fff7ec;color:#4a2410;font-weight:700;box-shadow:0 2px 0 rgba(0,0,0,.25);cursor:pointer;min-height:44px}
+button:active{transform:translateY(1px)}button.primary{background:linear-gradient(#ffb347,#f07f13);color:#fff}
+button.danger{background:#c0392b;color:#fff}button.big{display:block;width:100%;margin:10px 0;padding:16px;font-size:20px}
+button:disabled{opacity:.45}.hidden{display:none!important}
+#hud{position:absolute;top:calc(6px + env(safe-area-inset-top));left:6px;right:6px;display:flex;gap:6px;align-items:center;pointer-events:none}
+#hud>*{pointer-events:auto}.pill{background:rgba(43,26,18,.85);color:#ffe9c9;padding:8px 12px;border-radius:999px;font-weight:800;font-size:14px;white-space:nowrap}
+.pill.grow{flex:1;overflow:hidden;text-overflow:ellipsis;font-weight:600}.iconbtn{width:44px;height:44px;border-radius:50%;padding:0;font-size:20px}
+#dayBar{position:absolute;top:calc(58px + env(safe-area-inset-top));left:6px;display:flex;gap:6px;flex-wrap:wrap}
+#dock{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(8px + env(safe-area-inset-bottom));display:flex;gap:6px;background:rgba(43,26,18,.88);padding:6px;border-radius:20px;max-width:98vw;overflow-x:auto}
+#dock button{position:relative;display:flex;flex-direction:column;align-items:center;gap:0;padding:6px 10px;font-size:20px;background:transparent;color:#ffe9c9;box-shadow:none;min-width:58px}
+#dock button span{font-size:11px}.badge{position:absolute;top:0;right:2px;background:#e74c3c;color:#fff;border-radius:50%;width:20px;height:20px;font-size:12px;font-style:normal;line-height:20px}
+#toast{position:absolute;left:50%;top:18%;transform:translateX(-50%);background:rgba(43,26,18,.92);color:#ffe9c9;padding:12px 18px;border-radius:16px;font-weight:700;max-width:90vw;text-align:center;z-index:30}
+#sheet{position:absolute;left:50%;transform:translateX(-50%);bottom:0;width:min(760px,100vw);max-height:82vh;background:#fff8ee;border-radius:24px 24px 0 0;box-shadow:0 -8px 40px rgba(0,0,0,.45);z-index:20;display:flex;flex-direction:column}
+.sheetHead{display:flex;justify-content:space-between;align-items:center;padding:12px 16px 4px}.sheetHead h2{margin:0;font-size:20px}
+#sheetBody{overflow-y:auto;padding:8px 16px calc(18px + env(safe-area-inset-bottom))}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.card{background:#fff;border:2px solid #f0dcc0;border-radius:16px;padding:10px}.card h3{margin:2px 0;font-size:15px}.card p{margin:3px 0;font-size:13px;color:#6b4a33}
+.card button{width:100%;margin-top:6px}.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}.tabs button.on{background:#f07f13;color:#fff}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 0}.row>*{flex:0 1 auto}
+input,select,textarea{font:inherit;padding:10px;border:2px solid #e6cba8;border-radius:12px;background:#fff;min-height:44px}
+textarea{width:100%;min-height:70px}.speech{background:#fff;border:2px solid #f0dcc0;border-radius:16px;padding:12px;font-size:17px;line-height:1.45}
+.sub{color:#7a5a44}.tiny{font-size:12px;color:#8a6a54}.warn{color:#b03a2e;font-weight:700}.good{color:#1e8449;font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:6px;border-bottom:1px solid #f0dcc0;text-align:left}
+.qty{display:inline-flex;gap:6px;align-items:center}.qty button{width:40px;padding:6px}
+#welcome{position:absolute;inset:0;background:radial-gradient(circle at 50% 30%,#8a4b24,#2b1a12 75%);display:flex;align-items:center;justify-content:center;z-index:50;padding:16px}
+.welcomeCard{background:#fff8ee;border-radius:28px;padding:28px;width:min(430px,94vw);text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.welcomeCard h1{margin:4px 0;font-size:36px;color:#7a3b1e}.logoCup{font-size:64px}
+.posGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px}
+.posGrid button{padding:14px 8px}.posGrid button small{display:block;font-weight:600;color:#7a5a44}
+@media (orientation:portrait){.pill{font-size:12px;padding:7px 9px}#hudStatus{display:none}#dock button{min-width:50px;padding:6px 6px}}
+
+.bar{height:12px;background:#f0dcc0;border-radius:999px;overflow:hidden;margin:6px 0}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#ffb347,#f07f13);border-radius:999px;transition:width .4s}
+#dock button{transition:transform .15s}#dock button:active{transform:scale(.92)}
+.pill{box-shadow:0 3px 10px rgba(0,0,0,.3)}
+.card{box-shadow:0 3px 8px rgba(122,59,30,.12)}
+button.primary{box-shadow:0 3px 0 #b95a08,0 6px 14px rgba(240,127,19,.35)}
+
+/* Speaking-only + payment breakdown */
+.speakBox{background:#fff;border:2px solid #f0c98a;border-radius:18px;padding:12px;margin:10px 0}
+.speakBox h3{margin:2px 0 6px}
+.targetPhrase{font-size:19px;font-weight:700;text-align:center;background:#fff3df}
+.micBtn{font-size:17px;padding:14px 20px;border-radius:999px}
+.micBtn.listening{background:linear-gradient(#e74c3c,#c0392b)!important;color:#fff;animation:micPulse 1s infinite}
+@keyframes micPulse{0%{box-shadow:0 0 0 0 rgba(231,76,60,.55)}70%{box-shadow:0 0 0 16px rgba(231,76,60,0)}100%{box-shadow:0 0 0 0 rgba(231,76,60,0)}}
+.secondaryBtn{font-size:12px;padding:7px 10px;min-height:36px;opacity:.75;background:#f3e7d7}
+</style></head>
+<body>
+<div id="app">
+ <canvas id="game"></canvas>
+ <header id="hud">
+  <div class="pill" id="hudCoins">🪙 650</div><div class="pill" id="hudDay">Day 1</div>
+  <div class="pill" id="hudRating">★ 4.2</div><div class="pill" id="hudRush">Rush 1</div>
+  <div class="pill grow" id="hudStatus">Prepare your café</div>
+  <button class="iconbtn" id="btnZoomOut" aria-label="Zoom out">−</button>
+  <button class="iconbtn" id="btnZoomIn" aria-label="Zoom in">+</button>
+  <button class="iconbtn" id="btnSettings" aria-label="Settings">⚙</button>
+ </header>
+ <div id="dayBar">
+  <button id="btnStartDay" class="primary">▶ Start Day</button>
+  <button id="btnPause" class="hidden">⏸ Pause</button>
+  <button id="btnCloseEntry" class="hidden">Close Entry</button>
+  <button id="btnEndDay" class="hidden danger">End Day</button>
+  <button id="btnSpeed">1×</button>
+ </div>
+ <nav id="dock">
+  <button data-panel="build">🔨<span>Build</span></button>
+  <button data-panel="inventory">📦<span>Stock</span></button>
+  <button data-panel="supplier">🚚<span>Supplier</span></button>
+  <button data-panel="employees">👥<span>Staff</span></button>
+  <button data-panel="online">📱<span>Online</span><em id="onlineBadge" class="badge hidden">0</em></button>
+  <button data-panel="quests">🏆<span>Goals</span></button>
+  <button data-panel="reports">📊<span>Reports</span></button>
+  <button data-panel="save">💾<span>Save</span></button>
+ </nav>
+ <div id="toast" class="hidden"></div>
+ <section id="sheet" class="hidden"><div class="sheetHead"><h2 id="sheetTitle"></h2><button id="sheetClose" aria-label="Close">✕</button></div><div id="sheetBody"></div></section>
+ <section id="welcome" class="hidden"><div class="welcomeCard">
+   <div class="logoCup">☕</div><h1>Bonjour Empire</h1><p class="sub">Private Alpha 1.1 — Learning-First — you talk to every customer yourself — staff only help, French comes first.</p>
+   <button id="playEn" class="big primary">Play in English</button>
+   <button id="playFr" class="big">Jouer en français</button>
+   <p class="tiny">Progress saves on this device. No account. Works offline after first load (HTTPS/localhost).</p>
+ </div></section>
+</div>
+<script>
+/* Bonjour Empire — deterministic simulation core (browser + Node). No DOM. */
+(function (root, factory) { const api = factory(); if (typeof module !== 'undefined' && module.exports) module.exports = api; root.BECore = api; })(typeof self !== 'undefined' ? self : this, function () {
+'use strict';
+const CONFIG = {
+  startCoins: 650, gameSecondsPerRealSecond: 4, // coffee 120 game-sec = 30 real-sec at 1x
+  durations: { coffee: 120, tea: 60, sandwich: 180, croissant: 150 }, // game seconds, configurable
+  rushIntervals: {1:[120,180],2:[90,140],3:[60,90],4:[35,60],5:[20,35]}, // game seconds — Learning-First: gentler arrivals, conversation time protected
+  firstCustomerGameSec: 32, // ~8 real sec at 1x, for a fun alpha start
+  employeeShiftGameHours: 8, gameHoursPerDayCap: 12, dailyLearningGoal: 10, supplierCreditLimit: 15000, recoveryGrantFloor: 20000
+};
+const PRODUCTS = {
+  coffee:{id:'coffee',en:'Coffee',fr:'café',price:450,equip:'coffee_machine',recipe:{coffee:1,cup:1},drink:true},
+  tea:{id:'tea',en:'Tea',fr:'thé',price:400,equip:'tea_station',recipe:{tea:1,cup:1},drink:true},
+  sandwich:{id:'sandwich',en:'Veggie Sandwich',fr:'sandwich végétarien',price:850,equip:'sandwich_station',recipe:{bread:1,cheese:1,veg:1}},
+  croissant:{id:'croissant',en:'Croissant',fr:'croissant',price:550,equip:'oven',recipe:{flour:1,butter:1}}
+};
+const INGREDIENTS = {
+  coffee:{en:'Coffee portions',fr:'portions de café',cost:80}, tea:{en:'Tea',fr:'thé',cost:60},
+  milk:{en:'Milk',fr:'lait',cost:50}, sugar:{en:'Sugar',fr:'sucre',cost:20}, cup:{en:'Cups',fr:'gobelets',cost:30},
+  bread:{en:'Bread',fr:'pain',cost:90}, cheese:{en:'Cheese',fr:'fromage',cost:100}, veg:{en:'Vegetables',fr:'légumes',cost:80},
+  flour:{en:'Flour',fr:'farine',cost:70}, butter:{en:'Butter',fr:'beurre',cost:90}
+};
+const CATALOG = [
+ {id:'coffee_machine',cat:'kitchen',en:'Coffee Machine',fr:'Machine à café',cost:25000,appeal:2,build:0},
+ {id:'tea_station',cat:'kitchen',en:'Tea Station',fr:'Station de thé',cost:18000,appeal:2,build:60},
+ {id:'sandwich_station',cat:'kitchen',en:'Sandwich Station',fr:'Station sandwich',cost:35000,appeal:3,build:120},
+ {id:'oven',cat:'kitchen',en:'Bakery Oven',fr:'Four de boulangerie',cost:40000,appeal:3,build:120},
+ {id:'fridge',cat:'kitchen',en:'Fridge',fr:'Réfrigérateur',cost:22000,appeal:1,build:60},
+ {id:'shelf',cat:'kitchen',en:'Storage Shelf',fr:'Étagère',cost:9000,appeal:1,build:0},
+ {id:'table',cat:'seating',en:'Table + 2 Chairs',fr:'Table + 2 chaises',cost:12000,appeal:3,seats:2,build:0},
+ {id:'booth',cat:'seating',en:'Booth',fr:'Banquette',cost:24000,appeal:5,seats:4,build:60},
+ {id:'sofa',cat:'seating',en:'Sofa Corner',fr:'Coin canapé',cost:20000,appeal:4,seats:2,build:0},
+ {id:'outdoor',cat:'seating',en:'Outdoor Table',fr:'Table extérieure',cost:14000,appeal:3,seats:2,build:0},
+ {id:'pos',cat:'infra',en:'Extra POS',fr:'Caisse supplémentaire',cost:20000,appeal:1,build:0},
+ {drive:0,id:'drive_through',cat:'infra',en:'Drive-Through',fr:'Service au volant',cost:80000,appeal:6,build:300,unique:true},
+ {id:'online_pickup',cat:'infra',en:'Online Pickup',fr:'Comptoir commandes en ligne',cost:30000,appeal:4,build:120,unique:true},
+ {id:'land',cat:'infra',en:'Land Expansion',fr:'Agrandissement du terrain',cost:60000,appeal:5,build:300,unique:true},
+ {id:'plant',cat:'decor',en:'Plant',fr:'Plante',cost:4000,appeal:2,build:0},
+ {id:'painting',cat:'decor',en:'Painting',fr:'Tableau',cost:6000,appeal:2,build:0},
+ {id:'sign',cat:'decor',en:'Neon Sign',fr:'Enseigne',cost:15000,appeal:4,build:0},
+ {id:'fountain',cat:'decor',en:'Fountain',fr:'Fontaine',cost:30000,appeal:6,build:120},
+ {id:'tree',cat:'decor',en:'Tree',fr:'Arbre',cost:8000,appeal:3,build:0}
+];
+const NAMES=['Emma','Liam','Olivia','Noah','Ava','Lucas','Mia','Ethan','Chloé','Louis','Léa','Hugo','Jade','Raphael','Alice','Nathan','Camille','Antoine','Sophie','Gabriel'];
+let seed=1234567; function setSeed(s){seed=s>>>0||1;} function rnd(){seed=(seed*1664525+1013904223)>>>0;return seed/4294967296;}
+function ri(a,b){return a+Math.floor(rnd()*(b-a+1));} function pick(a){return a[Math.floor(rnd()*a.length)];}
+function uid(p){return p+'-'+Date.now().toString(36)+'-'+Math.floor(rnd()*1e9).toString(36);}
+function newState(lang){
+  return {schema:1,version:'1.1.0',createdAt:Date.now(),coins:CONFIG.startCoins*100,day:1,rush:1,level:1,reputation:4.2,
+   settings:{lang:lang||'en',customerLang:lang||'en',difficulty:'A1',subtitles:true,hints:true,speechRate:0.9,graphics:'medium',music:true,sfx:true,volume:0.6,speed:1,theme:'cream',restaurantName:'Bonjour Empire'},
+   inventory:{coffee:5,tea:0,milk:10,sugar:10,cup:10,bread:0,cheese:0,veg:0,flour:0,butter:0},
+   reserved:{},incoming:[],ledger:[],reports:[],employees:[],stored:[],
+   placed:[{uid:'start-coffee',type:'coffee_machine',x:2,y:1,rot:0},{uid:'start-counter',type:'counter',x:4,y:2,rot:0},{uid:'start-pos',type:'pos',x:5,y:2,rot:0}],
+   vocab:{},mistakes:[],langStats:{speaking:0,listening:0,reading:0,writing:0,correct:0,attempts:0},
+   dayStats:null,activeDay:null,cumulativeProfit:0,txSeq:0,xp:0,goalsClaimed:[],regulars:[],totals:{served:0,earned:0,customers:0},event:null,onlineOrders:[],learningGrantClaimed:false,recoveryNotice:null,creditBalance:0,deductionTotals:{}};
+}
+function tx(state,kind,amount,label,channel){ // amount in cents, signed
+  state.txSeq=(state.txSeq||0)+1; const t={id:'tx-'+state.txSeq,kind,amount:Math.round(amount),label,channel:channel||'',day:state.day,at:Date.now()};
+  if(state.ledger.some(x=>x.id===t.id)) return null; state.ledger.push(t); state.coins+=t.amount; return t;
+}
+function ownedTypes(state){return state.placed.map(p=>p.type);}
+function unlockedProducts(state){const o=ownedTypes(state);return Object.values(PRODUCTS).filter(p=>o.includes(p.equip));}
+function recipeFor(line){const r=Object.assign({},PRODUCTS[line.product].recipe); if(PRODUCTS[line.product].drink){ if(line.milk&&line.milk!=='none')r.milk=(r.milk||0)+1; if(line.sugar>0)r.sugar=(r.sugar||0)+1; } return r;}
+function neededForOrder(lines){const n={}; lines.forEach(l=>{const r=recipeFor(l);Object.keys(r).forEach(k=>n[k]=(n[k]||0)+r[k]*l.qty);}); return n;}
+function available(state,k){return (state.inventory[k]||0)-(state.reserved[k]||0);}
+function canReserve(state,lines){const n=neededForOrder(lines); return Object.keys(n).every(k=>available(state,k)>=n[k]);}
+function reserve(state,lines){ if(!canReserve(state,lines))return false; const n=neededForOrder(lines); Object.keys(n).forEach(k=>state.reserved[k]=(state.reserved[k]||0)+n[k]); return true;}
+function consumeReserved(state,lines){const n=neededForOrder(lines); Object.keys(n).forEach(k=>{state.reserved[k]=Math.max(0,(state.reserved[k]||0)-n[k]); state.inventory[k]=Math.max(0,(state.inventory[k]||0)-n[k]);});}
+function releaseReserved(state,lines){const n=neededForOrder(lines); Object.keys(n).forEach(k=>state.reserved[k]=Math.max(0,(state.reserved[k]||0)-n[k]));}
+function linePrice(l){let p=PRODUCTS[l.product].price; if(l.size==='S')p-=50; if(l.size==='L')p+=100; if(l.milk==='oat')p+=50; return p*l.qty;}
+function orderTotal(lines){return lines.reduce((s,l)=>s+linePrice(l),0);}
+function normLine(l){return {product:l.product,qty:l.qty||1,size:l.size||'M',milk:l.milk||'none',sugar:l.sugar||0};}
+function linesMatch(a,b){ const key=l=>{const n=normLine(l);return [n.product,n.qty,n.size,n.milk,n.sugar].join('|');};
+  const A=a.map(key).sort(),B=b.map(key).sort(); return A.length===B.length&&A.every((v,i)=>v===B[i]); }
+function describeLine(l,lang){const p=PRODUCTS[l.product]; const size={S:lang==='fr'?'petit':'small',M:lang==='fr'?'moyen':'medium',L:lang==='fr'?'grand':'large'}[l.size||'M'];
+  let s=(l.qty>1?l.qty+' × ':'')+(p.drink?size+' ':'')+(lang==='fr'?p.fr:p.en);
+  if(p.drink){ if(l.milk==='regular')s+=lang==='fr'?' avec du lait':' with milk'; if(l.milk==='oat')s+=lang==='fr'?" avec du lait d'avoine":' with oat milk';
+    if(l.sugar>0)s+=lang==='fr'?(' et '+l.sugar+' sucre'+(l.sugar>1?'s':'')):(' and '+l.sugar+' sugar'+(l.sugar>1?'s':'')); }
+  return s;}
+function orderText(lines,lang){return lines.map(l=>describeLine(l,lang)).join(lang==='fr'?' et ':', ');}
+function generateOrder(state,difficulty){
+  const prods=unlockedProducts(state); if(!prods.length)return [];
+  const maxLines=difficulty==='A1'?1:difficulty==='A2'?2:3; const n=ri(1,maxLines); const lines=[];
+  for(let i=0;i<n;i++){const p=pick(prods); const l={product:p.id,qty:difficulty==='A1'?1:ri(1,2),size:pick(['S','M','M','L']),milk:p.drink?pick(['none','regular','regular','oat']):'none',sugar:p.drink?ri(0,2):0};
+    const ex=lines.find(x=>x.product===l.product&&x.size===l.size&&x.milk===l.milk&&x.sugar===l.sugar); if(ex)ex.qty+=l.qty; else lines.push(l);}
+  return lines;
+}
+function greetingCheck(text,lang){const t=(text||'').toLowerCase(); if(lang==='fr')return /bonjour|bonsoir|salut|bienvenue/.test(t); return /hello|hi|welcome|good morning|good afternoon/.test(t);}
+function supplierTextCheck(text,items){const t=(text||'').toLowerCase(); const missing=[];
+  items.forEach(it=>{const fr=INGREDIENTS[it.key].fr.toLowerCase(); const root=fr.split(' ').pop(); if(!t.includes(root)&&!t.includes(it.key))missing.push(it.key);});
+  return {ok:missing.length===0&&/bonjour|je voudrais|commander/.test(t),missing};}
+function productionCapacity(state,equip){return Math.max(1,state.placed.filter(p=>p.type===equip).length);}
+function salaryFor(employee,gameHours){const h=Math.min(gameHours,CONFIG.employeeShiftGameHours); return Math.round(employee.salaryPerShift*Math.min(1,h/CONFIG.employeeShiftGameHours));}
+function placementValid(state,item,x,y,ignoreUid){
+  if(x<0||y<0||x>11||y>8)return {ok:false,reason:'outside'};
+  if(y===4&&x>=3&&x<=8)return {ok:false,reason:'pathway'}; // keep customer path clear
+  const clash=state.placed.some(p=>p.uid!==ignoreUid&&p.x===x&&p.y===y);
+  if(clash)return {ok:false,reason:'occupied'};
+  const cat=CATALOG.find(c=>c.id===item); if(cat&&cat.unique&&state.placed.some(p=>p.type===item&&p.uid!==ignoreUid))return {ok:false,reason:'unique'};
+  return {ok:true};
+}
+function appeal(state){return state.placed.reduce((s,p)=>{const c=CATALOG.find(x=>x.id===p.type);return s+(c?c.appeal:1);},0);}
+function seats(state){return state.placed.reduce((s,p)=>{const c=CATALOG.find(x=>x.id===p.type);return s+(c&&c.seats?c.seats:0);},0);}
+function reconcile(state,opening){const sum=state.ledger.filter(t=>t.day===state.day).reduce((s,t)=>s+t.amount,0); return opening+sum===state.coins;}
+function exportSave(state){return JSON.stringify({app:'BonjourEmpire',schema:state.schema,exportedAt:new Date().toISOString(),state});}
+function importSave(json){const o=JSON.parse(json); if(o.app!=='BonjourEmpire'||!o.state||o.state.schema!==1)throw new Error('Invalid Bonjour Empire save'); return migrate(o.state);}
+function rushSuggestion(stats){ if(!stats||stats.served<3)return 0; const acc=stats.orders?stats.correct/stats.orders:1; const ab=stats.arrived?stats.abandoned/stats.arrived:0;
+  if(acc>=0.8&&ab<=0.15&&stats.satisfaction>=4)return 1; if(ab>0.35||stats.satisfaction<3)return -1; return 0;}
+
+/* ---- Alpha 1.1: personalities, conversation variety, events, quests, migration ---- */
+const PERSONALITIES=[
+ {id:'friendly',en:'Friendly neighbour',fr:'Voisin sympathique',patience:1.25,tip:0.12,emoji:'😊'},
+ {id:'rushed',en:'In a rush',fr:'Pressé',patience:0.55,tip:0.05,emoji:'⏰'},
+ {id:'chatty',en:'Chatty',fr:'Bavard',patience:1.4,tip:0.15,emoji:'💬'},
+ {id:'picky',en:'Picky',fr:'Exigeant',patience:0.85,tip:0.08,emoji:'🧐'},
+ {id:'tourist',en:'Tourist',fr:'Touriste',patience:1.1,tip:0.18,emoji:'📷'},
+ {id:'regular',en:'Regular',fr:'Habitué',patience:1.3,tip:0.15,emoji:'⭐'},
+ {id:'student',en:'Student',fr:'Étudiant',patience:1.0,tip:0.04,emoji:'🎒'},
+ {id:'business',en:'Business person',fr:"Personne d'affaires",patience:0.7,tip:0.2,emoji:'💼'}];
+const SCENARIOS=['none','none','none','recommend','allergy','complaint','change','vegetarian','price'];
+function makeProfile(state){
+  // returning regular?
+  if(state.regulars&&state.regulars.length&&rnd()<0.22){
+    const reg=pick(state.regulars);
+    return {personality:PERSONALITIES.find(x=>x.id==='regular'),name:reg.name,regular:reg,scenario:'none',
+      preference:reg.usual&&reg.usual[0]?reg.usual[0].product:'coffee'};
+  }
+  const personality=pick(PERSONALITIES);
+  const prods=unlockedProducts(state);
+  return {personality,name:pick(NAMES),regular:null,scenario:pick(SCENARIOS),
+    preference:prods.length?pick(prods).id:'coffee'};
+}
+const ORDER_OPEN={
+ en:['Hello! I would like ','Hi there, could I get ','Good day! Please may I have ','Hello, one moment… I will take ','Hi! For me, '],
+ fr:['Bonjour ! Je voudrais ','Bonjour, est-ce que je peux avoir ','Bonjour ! Pour moi, ce sera ','Bonjour, je vais prendre ','Bonjour ! Je commande ']};
+const ORDER_CLOSE={
+ en:[', please.',' please, thank you.',', thanks!',' — that is all, thank you.'],
+ fr:[', s’il vous plaît.',', merci beaucoup !',' s’il vous plaît, merci.',', c’est tout, merci.']};
+const PERSONA_LINE={
+ friendly:{en:'Lovely café you have here!',fr:'Quel joli café vous avez !'},
+ rushed:{en:'I am in a hurry, sorry!',fr:'Je suis pressé, désolé !'},
+ chatty:{en:'Beautiful day, is it not? I come here often.',fr:'Belle journée, non ? Je viens souvent ici.'},
+ picky:{en:'Please make it exactly as I ask.',fr:'Faites-le exactement comme je demande, s’il vous plaît.'},
+ tourist:{en:'I am visiting — your café looks wonderful!',fr:'Je suis en visite — votre café est magnifique !'},
+ regular:{en:'The usual for me, please!',fr:'Comme d’habitude pour moi, s’il vous plaît !'},
+ student:{en:'I am studying nearby all day.',fr:'J’étudie près d’ici toute la journée.'},
+ business:{en:'I have a meeting in twenty minutes.',fr:'J’ai une réunion dans vingt minutes.'}};
+function conversationText(customer,lang){
+  const open=pick(ORDER_OPEN[lang]||ORDER_OPEN.en), close=pick(ORDER_CLOSE[lang]||ORDER_CLOSE.en);
+  const persona=customer.personality?(PERSONA_LINE[customer.personality.id]||{})[lang]:'';
+  return (persona?persona+' ':'')+open+orderText(customer.order,lang)+close;
+}
+function scenarioText(customer,lang){
+  const sc=customer.scenario;
+  if(sc==='recommend')return lang==='fr'?'Qu’est-ce que vous me recommandez aujourd’hui ?':'What do you recommend today?';
+  if(sc==='allergy')return lang==='fr'?'Attention, j’ai une allergie. Est-ce que cela contient du lait ou du fromage ?':'Careful, I have an allergy. Does this contain milk or cheese?';
+  if(sc==='vegetarian')return lang==='fr'?'Je suis végétarien. Votre sandwich est-il sans viande ?':'I am vegetarian. Is your sandwich meat-free?';
+  if(sc==='price')return lang==='fr'?'C’est combien en tout, s’il vous plaît ?':'How much is it in total, please?';
+  if(sc==='complaint')return lang==='fr'?'La dernière fois, mon café était froid. J’espère que ce sera meilleur aujourd’hui.':'Last time my coffee was cold. I hope it is better today.';
+  if(sc==='change')return lang==='fr'?'Attendez, je change d’avis !':'Wait, I changed my mind!';
+  return '';
+}
+function allergyInfo(lines){ // honest ingredient facts from recipes
+  const ings=neededForOrder(lines);
+  return {milk:!!ings.milk,cheese:!!ings.cheese,vegetarian:true,contains:Object.keys(ings)};
+}
+function tipFor(customer,satisfaction,firstTry,totalCents){
+  if(!customer||satisfaction<3.5)return 0;
+  let rate=customer.personality?customer.personality.tip:0.08;
+  if(satisfaction>=4.7)rate+=0.08; if(firstTry)rate+=0.04;
+  if(customer.scenarioBonus)rate+=0.06;
+  return Math.round(totalCents*rate);
+}
+function substituteFor(state,lines){
+  const prods=unlockedProducts(state).filter(p=>canReserve(state,[{product:p.id,qty:1,size:'M',milk:'none',sugar:0}]));
+  const wanted=lines.map(l=>l.product);
+  const alt=prods.find(p=>!wanted.includes(p.id))||prods[0];
+  return alt?[{product:alt.id,qty:1,size:'M',milk:'none',sugar:0}]:null;
+}
+const EVENTS=[
+ {id:'none',en:'A normal day',fr:'Une journée normale',spawn:1,bias:null},
+ {id:'morning_rush',en:'Morning rush in town!',fr:'Heure de pointe en ville !',spawn:0.65,bias:'coffee'},
+ {id:'rainy',en:'Rainy day — people want warm tea',fr:'Jour de pluie — on veut du thé chaud',spawn:1.1,bias:'tea'},
+ {id:'local_event',en:'Local market day — many visitors!',fr:'Jour de marché — beaucoup de visiteurs !',spawn:0.8,bias:null},
+ {id:'quiet',en:'A quiet day',fr:'Une journée calme',spawn:1.45,bias:null}];
+function rollEvent(){const r=rnd();return r<0.45?EVENTS[0]:pick(EVENTS.slice(1));}
+function generateOrderBiased(state,difficulty,bias,group){
+  const lines=generateOrder(state,difficulty);
+  if(bias&&unlockedProducts(state).some(p=>p.id===bias)&&rnd()<0.55){
+    const ex=lines.find(l=>l.product===bias);
+    if(ex)ex.qty+=1; else lines[0]={product:bias,qty:1,size:'M',milk:bias==='coffee'?'regular':'none',sugar:1};
+  }
+  if(group)lines.forEach(l=>l.qty+=ri(2,4));
+  return lines;
+}
+const QUESTS=[
+ {id:'serve10',en:'Serve 10 customers',fr:'Servir 10 clients',metric:'served',target:10,reward:5000},
+ {id:'serve50',en:'Serve 50 customers',fr:'Servir 50 clients',metric:'served',target:50,reward:20000},
+ {id:'serve200',en:'Serve 200 customers',fr:'Servir 200 clients',metric:'served',target:200,reward:60000},
+ {id:'earn500',en:'Earn 500 coins in sales',fr:'Gagner 500 pièces de ventes',metric:'earned',target:50000,reward:8000},
+ {id:'hire1',en:'Hire your first employee',fr:'Embaucher votre premier employé',metric:'employees',target:1,reward:8000},
+ {id:'seats4',en:'Have 4 seats',fr:'Avoir 4 places assises',metric:'seats',target:4,reward:8000},
+ {id:'appeal20',en:'Reach café appeal 20',fr:'Atteindre un attrait de 20',metric:'appeal',target:20,reward:15000},
+ {id:'channels',en:'Open drive-through or online orders',fr:'Ouvrir le service au volant ou les commandes en ligne',metric:'channels',target:1,reward:20000},
+ {id:'fr50',en:'Complete 50 language activities',fr:'Terminer 50 activités de langue',metric:'language',target:50,reward:12000},
+ {id:'day7',en:'Reach Day 7',fr:'Atteindre le jour 7',metric:'day',target:7,reward:15000}];
+function questProgress(state,q){
+  const t=state.totals||{};
+  switch(q.metric){
+    case 'served':return t.served||0; case 'earned':return t.earned||0;
+    case 'employees':return state.employees.length; case 'seats':return seats(state);
+    case 'appeal':return appeal(state);
+    case 'channels':return state.placed.some(p=>p.type==='drive_through'||p.type==='online_pickup')?1:0;
+    case 'language':return state.langStats.speaking+state.langStats.listening+state.langStats.reading+state.langStats.writing;
+    case 'day':return state.day; default:return 0;
+  }
+}
+function claimQuests(state){ // returns newly claimed quests; rewards via ledger (auditable, no duplicates)
+  state.goalsClaimed=state.goalsClaimed||[];const done=[];
+  QUESTS.forEach(q=>{if(!state.goalsClaimed.includes(q.id)&&questProgress(state,q)>=q.target){
+    state.goalsClaimed.push(q.id);tx(state,'quest',q.reward,'Quest: '+q.en);done.push(q);}});
+  return done;
+}
+function gainXp(state,amount){state.xp=(state.xp||0)+amount;
+  const lvl=1+Math.floor(Math.sqrt(state.xp/120));const up=lvl>state.level;state.level=Math.min(20,lvl);return up;}
+
+/* ---- Alpha 1.1 Learning-First: owner-only customers, support-only staff ---- */
+// FIRST motto is learning French. Staff NEVER greet, take orders, use the POS,
+// serve a customer or collect payment. Only the owner talks to customers.
+const STAFF_ROLES=[
+ {id:'assistant',en:'Assistant — restocks, tray & delivery help',fr:'Assistant — stock, plateau et livraison',salaryPerShift:4000,
+  support:'Restocks shelves, puts ready orders on the counter tray, carries deliveries, warns about low stock. Never talks to customers.'},
+ {id:'barista',en:'Barista — faster drinks production',fr:'Barista — boissons plus rapides',salaryPerShift:4500,
+  support:'Speeds coffee/tea production after YOU confirm the order. Never takes or serves an order.'},
+ {id:'kitchen',en:'Kitchen — faster food production',fr:'Cuisine — plats plus rapides',salaryPerShift:4500,
+  support:'Speeds sandwich/bakery production after YOU confirm the order. Never talks to customers.'},
+ {id:'cleaner',en:'Cleaner — cleans tables',fr:'Nettoyage — tables',salaryPerShift:3000,
+  support:'Cleans dirty tables so new customers can sit. Never talks to customers.'}];
+function staffRole(id){return STAFF_ROLES.find(r=>r.id===id)||STAFF_ROLES[0];}
+function staffCanServeCustomer(){return false;} // owner-only, always. No business mode in 1.1.
+function activeStaff(state){return (state.employees||[]).filter(e=>!e.offToday);}
+function productionSpeed(state,equip){
+  const roles=activeStaff(state).map(e=>e.role);let m=1;
+  if(roles.includes('assistant'))m*=1.15;
+  if((equip==='coffee_machine'||equip==='tea_station')&&roles.includes('barista'))m*=1.45;
+  if((equip==='sandwich_station'||equip==='oven')&&roles.includes('kitchen'))m*=1.45;
+  return m;
+}
+function dailySalaryTotal(state,extraSalary){
+  return activeStaff(state).reduce((a,e)=>a+(e.salaryPerShift||0),0)+(extraSalary||0);
+}
+function recentDailyProfit(state){
+  const reps=(state.reports||[]).slice(-3);
+  if(!reps.length)return null;
+  return Math.round(reps.reduce((a,r)=>a+(r.profit||0),0)/reps.length);
+}
+function salaryWarning(state,extraSalary){
+  const daily=dailySalaryTotal(state,extraSalary),recent=recentDailyProfit(state);
+  // Warn when full-shift salaries would eat most/all of a typical day's profit,
+  // or when there is no profit history yet and salaries exceed 15% of cash on hand.
+  const warn=recent!==null?daily>Math.max(0,recent*0.7):daily>Math.max(6000,state.coins*0.15);
+  return {warn,dailySalary:daily,recentProfit:recent};
+}
+function patienceDrain(state,customerId,openCustomerId){
+  if(openCustomerId&&openCustomerId===customerId)return 0; // talking now: fully protected
+  if(openCustomerId){ // owner is talking to someone else
+    if(state.rush<=2)return 0; // low rush: nobody abandons while you learn
+    return state.rush===3?0.2:0.45;
+  }
+  return state.rush<=1?0.55:state.rush===2?0.7:1; // gentle even when idle at low rush
+}
+function learningReward(opts){ // cents; learning pays
+  opts=opts||{};const fr=opts.lang==='fr';let r=0;
+  if(opts.greeted)r+=fr?50:15;
+  if(opts.confirmed)r+=fr?50:15;
+  if(opts.servedPhrase)r+=fr?50:15;
+  if(opts.firstTry)r+=fr?100:30;
+  return r;
+}
+function supplierPurchase(state,items){ // never soft-lock: small essential orders on credit
+  const cost=items.reduce((a,i)=>a+i.qty*INGREDIENTS[i.key].cost,0);
+  if(state.coins>=cost){tx(state,'purchase',-cost,'Supplier order');
+    if(state.creditBalance>0)state.creditBalance=Math.max(0,state.creditBalance-Math.max(0,state.coins));return {ok:true,cost,credit:false};}
+  const creditRoom=CONFIG.supplierCreditLimit-(state.creditBalance||0);
+  if(cost<=creditRoom&&cost<=CONFIG.supplierCreditLimit){
+    state.creditBalance=(state.creditBalance||0)+cost;
+    tx(state,'purchase',-cost,'Supplier order (on credit)');return {ok:true,cost,credit:true};}
+  return {ok:false,cost,credit:false,reason:'insufficient'};
+}
+function applyRecovery(state){ // one-time learning grant for a negative save; progress untouched
+  if(state.coins<0&&!state.learningGrantClaimed){
+    const grant=-state.coins+CONFIG.recoveryGrantFloor;
+    state.learningGrantClaimed=true;
+    tx(state,'grant',grant,'Learning recovery grant (Alpha 1.1 balance fix)');
+    state.recoveryNotice={grant,day:state.day,shown:false};
+    return grant;
+  }
+  if(state.coins<0){ // already granted once: staff sent home, credit keeps game playable
+    (state.employees||[]).forEach(e=>e.offToday=true);
+  }
+  return 0;
+}
+
+/* ---- Alpha 1.1b: SPEAKING means speaking + full coins only for expected order ---- */
+// Speaking steps are validated from a speech-recognition transcript (keywords).
+// Typing/phrase-chips are NOT accepted for speaking in the UI. A self-reported
+// "I spoke" emergency fallback (mic unavailable) is recorded as NOT assessed
+// and earns reduced bonus. Writing stays writing (supplier), POS stays tapping.
+function normalizeSpeech(text){
+  return (text||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')
+    .replace(/[’']/g,' ').replace(/[^a-z0-9., ]/g,' ').replace(/\s+/g,' ').trim();
+}
+const FR_NUMBERS={un:1,une:1,deux:2,trois:3,quatre:4,cinq:5,six:6,sept:7,huit:8,neuf:9,dix:10,
+ onze:11,douze:12,treize:13,quatorze:14,quinze:15,vingt:20,trente:30,quarante:40,cinquante:50,
+ soixante:60,cent:100};
+const EN_NUMBERS={one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,nine:9,ten:10,
+ eleven:11,twelve:12,twenty:20,thirty:30,forty:40,fifty:50,sixty:60};
+function speechNumbers(text){
+  const t=normalizeSpeech(text);const nums=[];
+  const digitRe=/(\d+)(?:[.,](\d{1,2}))?/g;let m;
+  while((m=digitRe.exec(t))!==null){nums.push(parseInt(m[1],10)*100+(m[2]?parseInt((m[2]+'0').slice(0,2),10):0));}
+  const words=t.split(' ');let cur=null;
+  words.forEach(w=>{
+    const v=FR_NUMBERS[w]!==undefined?FR_NUMBERS[w]:EN_NUMBERS[w];
+    if(v!==undefined){cur=(cur||0)+v;}
+    else if(cur!==null){nums.push(cur*100);cur=null;}
+  });
+  if(cur!==null)nums.push(cur*100);
+  // "six dollars cinquante" / "six fifty": dollars word then cents word
+  return nums;
+}
+function productSpeechWords(line,lang){
+  const p=PRODUCTS[line.product];
+  if(lang==='fr')return {coffee:['cafe'],tea:['the'],sandwich:['sandwich'],croissant:['croissant']}[line.product]||[normalizeSpeech(p.fr)];
+  return {coffee:['coffee'],tea:['tea'],sandwich:['sandwich'],croissant:['croissant']}[line.product]||[normalizeSpeech(p.en)];
+}
+function speechExpected(step,lang,ctx){
+  ctx=ctx||{};const fr=lang==='fr';
+  switch(step){
+    case 'greet':return fr?[['bonjour','bonsoir','salut'],['bienvenue','aider','comment']]
+                          :[['hello','hi','welcome','good morning','good afternoon'],['welcome','help','how are you']];
+    case 'ask':return fr?[['grand','petit','moyen'],['lait','sucre','emporter','place']]
+                        :[['large','small','medium'],['milk','sugar','takeaway','here']];
+    case 'confirm':{const groups=[];
+      (ctx.lines||[]).forEach(l=>{groups.push(productSpeechWords(l,lang));
+        if(l.qty>1)groups.push([String(l.qty),Object.keys(fr?FR_NUMBERS:EN_NUMBERS).find(k=>(fr?FR_NUMBERS:EN_NUMBERS)[k]===l.qty)||String(l.qty)]);});
+      return groups.length?groups:[fr?['commande']:['order']];}
+    case 'price':return [['__price__']];
+    case 'serve':return fr?[['voici'],['merci','bonne journee','bonne journee']]
+                          :[['here is','here you go','here'],['thank','thanks']];
+    case 'apology':return fr?[['desole','pardon','excusez'],['merci','propose','remplacer','autre','patienter']]
+                            :[['sorry','apologize','excuse'],['thank','instead','replace','wait']];
+    case 'recommend':{const prod=ctx.product?productSpeechWords({product:ctx.product},lang):[];
+      return [fr?['recommande','conseille']:['recommend','suggest']].concat(prod.length?[prod]:[]);}
+    case 'allergy':return fr?[['verifions','contient','allergie','ingredients'],['lait','fromage','vegetarien','viande']]
+                            :[['check','contains','allergy','ingredients'],['milk','cheese','vegetarian','meat']];
+    case 'staff':return fr?[['prepare','nettoie','aide','range'],['cafe','table','stock','commande','the']]
+                          :[['prepare','clean','help','restock'],['coffee','table','stock','order','tea']];
+    default:return [];
+  }
+}
+function validateSpeech(step,transcript,lang,ctx){
+  ctx=ctx||{};const t=normalizeSpeech(transcript);
+  if(step==='price'){
+    const target=ctx.amountCents||0;const nums=speechNumbers(transcript);
+    // accept exact cents, or whole dollars when price is whole, or dollars+cents words
+    const ok=nums.some(n=>Math.abs(n-target)<=1)||
+      (target%100===0&&nums.some(n=>n===target))||
+      (nums.length>=2&&Math.abs(nums[0]+(nums[1]<=9900?nums[1]/100:0)-target)<=1);
+    const dollarsOnly=nums.some(n=>Math.floor(n/100)===Math.floor(target/100));
+    const score=ok?1:(dollarsOnly?0.5:0);
+    return {step,score,ok:score>=0.8,found:ok?['price']:dollarsOnly?['dollars']:[],
+      missing:ok?[]:['price'],heard:transcript||'',assessed:true};
+  }
+  const groups=speechExpected(step,lang,ctx);
+  if(!groups.length)return {step,score:0,ok:false,found:[],missing:[],heard:transcript||'',assessed:true};
+  const found=[],missing=[];
+  groups.forEach(g=>{
+    const hit=g.find(w=>t.includes(normalizeSpeech(w)));
+    if(hit)found.push(hit);else missing.push(g[0]);
+  });
+  const score=found.length/groups.length;
+  return {step,score,ok:score>=0.8,found,missing,heard:transcript||'',assessed:true};
+}
+function speakingBonusFor(result,fullCents){
+  if(!result)return 0;
+  if(result.selfReported)return Math.round(fullCents/2); // emergency fallback: half, not assessed
+  if(result.score>=0.8)return fullCents;
+  if(result.score>=0.4)return Math.round(fullCents/2);
+  return 0;
+}
+/* Payment: full coins ONLY when delivered as expected. Every cut is explained. */
+const DEDUCTION_RATES={
+  wrongProduct:0.40,   // of expected line price, per missing/wrong-product line
+  wrongQuantity:0.20,  // of expected line price, scaled by qty difference share
+  wrongSize:0.10, wrongMilk:0.10, wrongSugar:0.05,
+  extraItem:0.10,      // of extra line price (waste)
+  late:0.10,           // of order price
+  complaintUnresolved:0.15,
+  capShareOfPrice:0.90
+};
+function diffOrder(expected,delivered){
+  const issues=[];const exp=(expected||[]).map(normLine),del=(delivered||[]).map(normLine);
+  const usedDel=new Set();
+  exp.forEach(e=>{
+    let idx=del.findIndex((d,i)=>!usedDel.has(i)&&d.product===e.product);
+    if(idx<0){issues.push({code:'wrongProduct',line:e,amount:Math.round(linePrice(e)*DEDUCTION_RATES.wrongProduct)});return;}
+    usedDel.add(idx);const d=del[idx];const lp=linePrice(e);
+    if(d.qty!==e.qty)issues.push({code:'wrongQuantity',line:e,
+      amount:Math.round(lp*DEDUCTION_RATES.wrongQuantity*Math.min(1,Math.abs(d.qty-e.qty)/e.qty))});
+    if(PRODUCTS[e.product].drink||e.size){
+      if(d.size!==e.size)issues.push({code:'wrongSize',line:e,amount:Math.round(lp*DEDUCTION_RATES.wrongSize)});
+      if(d.milk!==e.milk)issues.push({code:'wrongMilk',line:e,amount:Math.round(lp*DEDUCTION_RATES.wrongMilk)});
+      if(d.sugar!==e.sugar)issues.push({code:'wrongSugar',line:e,amount:Math.round(lp*DEDUCTION_RATES.wrongSugar)});
+    }
+  });
+  del.forEach((d,i)=>{if(!usedDel.has(i))
+    issues.push({code:'extraItem',line:d,amount:Math.round(linePrice(d)*DEDUCTION_RATES.extraItem)});});
+  return issues;
+}
+function paymentBreakdown(opts){
+  opts=opts||{};const lang=opts.lang||'fr';const fr=lang==='fr';
+  const expected=opts.expectedLines||opts.deliveredLines||[];
+  const delivered=opts.deliveredLines||expected;
+  const price=orderTotal(expected); // full coins = price of what customer asked for
+  const lines=[{code:'price',amount:price}];
+  const issues=diffOrder(expected,delivered);
+  const deductions=[];
+  issues.forEach(i=>deductions.push({code:i.code,amount:-i.amount,line:i.line}));
+  if(opts.late)deductions.push({code:'late',amount:-Math.round(price*DEDUCTION_RATES.late)});
+  if(opts.complaintUnresolved)deductions.push({code:'complaintUnresolved',amount:-Math.round(price*DEDUCTION_RATES.complaintUnresolved)});
+  // speaking deductions: missing/unclear speech cuts a fixed amount; self-reported = no cut, half bonus
+  const speech=opts.speech||{};const speakCut=fr?25:10;
+  ['greet','confirm','serve'].forEach(step=>{
+    if(opts.notApplicable&&opts.notApplicable.includes(step))return;
+    const r=speech[step];
+    if(!r)deductions.push({code:step+'NotSpoken',amount:-speakCut});
+    else if(!r.selfReported&&r.score<0.4)deductions.push({code:step+'Unclear',amount:-speakCut});
+  });
+  // cap total deductions: never wipe out an order; net floors at zero
+  let dedTotal=deductions.reduce((a,d)=>a-d.amount,0);
+  const cap=Math.round(price*DEDUCTION_RATES.capShareOfPrice);
+  if(dedTotal>cap&&dedTotal>0){
+    const scale=cap/dedTotal;let assigned=0;
+    deductions.forEach((d,i)=>{if(i===deductions.length-1)d.amount=-(cap-assigned);
+      else{d.amount=-Math.round(-d.amount*scale);assigned+=-d.amount;}});
+    dedTotal=cap;
+  }
+  deductions.forEach(d=>lines.push(d));
+  // learning bonuses, scaled by actual speaking quality
+  const full=fr?50:15;
+  const bonusLines=[];
+  [['greet','greetBonus'],['confirm','confirmBonus'],['serve','serveBonus']].forEach(([step,code])=>{
+    if(opts.notApplicable&&opts.notApplicable.includes(step))return;
+    const b=speakingBonusFor(speech[step],full);
+    if(b)bonusLines.push({code,amount:b,selfReported:!!(speech[step]&&speech[step].selfReported)});
+  });
+  if(opts.firstTry&&!issues.length)bonusLines.push({code:'firstTryBonus',amount:fr?100:30});
+  bonusLines.forEach(b=>lines.push(b));
+  const bonusTotal=bonusLines.reduce((a,b)=>a+b.amount,0);
+  const tip=(!issues.length&&!opts.complaintUnresolved)?(opts.tip||0):0;
+  if(tip)lines.push({code:'tip',amount:tip});
+  const net=Math.max(0,price-dedTotal+bonusTotal+tip);
+  const perfect=!issues.length&&!opts.late&&!opts.complaintUnresolved&&
+    ['greet','confirm','serve'].every(st=>(opts.notApplicable||[]).includes(st)||
+      (speech[st]&&speech[st].score>=0.8&&!speech[st].selfReported));
+  const reaction=perfect?'perfect':(issues.length||dedTotal>price*0.25?'unhappy':'ok');
+  return {price,deductions,deductionTotal:dedTotal,bonuses:bonusLines,bonusTotal,tip,net,
+    perfect,reaction,issues,lines,
+    customerLine:perfect?(fr?'Parfait, exactement ce que j’ai commandé. Merci !':'Perfect, exactly what I ordered. Thank you!')
+      :reaction==='unhappy'?(fr?'Ce n’est pas ce que j’ai commandé…':'That is not what I ordered…')
+      :(fr?'Merci, mais faites attention la prochaine fois.':'Thank you, but please be careful next time.')};
+}
+
+
+function migrate(state){ // v1 saves from Alpha 1.0 must keep loading with zero progress loss
+  if(!state||typeof state!=='object')throw new Error('Invalid Bonjour Empire save');
+  const fresh=newState(state.settings&&state.settings.lang);
+  Object.keys(fresh).forEach(k=>{if(state[k]===undefined)state[k]=fresh[k];});
+  state.settings=Object.assign({},fresh.settings,state.settings||{});
+  state.inventory=Object.assign({},fresh.inventory,state.inventory||{});
+  state.langStats=Object.assign({},fresh.langStats,state.langStats||{});
+  state.totals=Object.assign({served:0,earned:0,customers:0},state.totals||{});
+  // backfill totals from ledger/reports so old players keep quest credit
+  if(!state.totals.earned)state.totals.earned=(state.ledger||[]).filter(t=>t.kind==='sale').reduce((s,t)=>s+t.amount,0);
+  if(!state.totals.served)state.totals.served=(state.reports||[]).reduce((s,r)=>s+(r.served||0),0);
+  // Learning-First: cashiers become support Assistants; salaries capped to new gentler rates
+  (state.employees||[]).forEach(e=>{
+    if(e.role==='cashier')e.role='assistant';
+    if(!STAFF_ROLES.some(r=>r.id===e.role))e.role='assistant';
+    e.salaryPerShift=Math.min(e.salaryPerShift||staffRole(e.role).salaryPerShift,staffRole(e.role).salaryPerShift);
+    if(e.offToday===undefined)e.offToday=false;
+  });
+  state.creditBalance=state.creditBalance||0;state.deductionTotals=state.deductionTotals||{};
+  applyRecovery(state); // negative save -> one-time grant, never a soft-lock
+  state.schema=1;state.version='1.1.0';return state;
+}
+
+return {CONFIG,PRODUCTS,INGREDIENTS,CATALOG,NAMES,setSeed,rnd,ri,pick,uid,newState,tx,unlockedProducts,neededForOrder,available,canReserve,reserve,consumeReserved,releaseReserved,linePrice,orderTotal,linesMatch,describeLine,orderText,generateOrder,greetingCheck,supplierTextCheck,productionCapacity,salaryFor,placementValid,appeal,seats,reconcile,exportSave,importSave,rushSuggestion,PERSONALITIES,SCENARIOS,makeProfile,conversationText,scenarioText,allergyInfo,tipFor,substituteFor,EVENTS,rollEvent,generateOrderBiased,QUESTS,questProgress,claimQuests,gainXp,migrate,STAFF_ROLES,staffRole,staffCanServeCustomer,activeStaff,productionSpeed,dailySalaryTotal,recentDailyProfit,salaryWarning,patienceDrain,learningReward,supplierPurchase,applyRecovery,normalizeSpeech,validateSpeech,speechExpected,speakingBonusFor,DEDUCTION_RATES,diffOrder,paymentBreakdown};
+});
+
+</script><script>
+/* WebAudio sound effects + gentle generated music. No external files. */
+(function(){let ctx=null,musicTimer=null;
+function ac(){if(!ctx)ctx=new (window.AudioContext||window.webkitAudioContext)();if(ctx.state==='suspended')ctx.resume();return ctx;}
+function tone(f,d,type,vol,when){try{const a=ac(),o=a.createOscillator(),g=a.createGain(),t=a.currentTime+(when||0);
+ o.type=type||'sine';o.frequency.value=f;g.gain.setValueAtTime(vol||0.12,t);g.gain.exponentialRampToValueAtTime(0.001,t+d);
+ o.connect(g).connect(a.destination);o.start(t);o.stop(t+d);}catch(e){}}
+window.BEAudio={
+ unlock(){try{ac();}catch(e){}},
+ coin(v){tone(1320,.12,'triangle',v);tone(1760,.18,'triangle',v,.07);},
+ bell(v){tone(880,.25,'sine',v);},
+ ready(v){tone(1046,.15,'triangle',v);tone(1318,.2,'triangle',v,.12);},
+ error(v){tone(220,.2,'square',v*0.5);},
+ build(v){tone(392,.12,'triangle',v);tone(523,.12,'triangle',v,.1);tone(659,.2,'triangle',v,.2);},
+ car(v){tone(523,.15,'sine',v);tone(523,.15,'sine',v,.2);},
+ startMusic(vol){this.stopMusic();const notes=[262,330,392,494,392,330,294,370];let i=0;
+   musicTimer=setInterval(()=>{tone(notes[i%notes.length],1.1,'triangle',vol*0.25);tone(notes[i%notes.length]/2,1.1,'sine',vol*0.18);i++;},1150);},
+ stopMusic(){if(musicTimer)clearInterval(musicTimer);musicTimer=null;}
+};})();
+
+</script><script>
+/* Bonjour Empire — game application: rendering, UI, live simulation. Core rules in core.js */
+(function(){'use strict';const C=window.BECore,$=id=>document.getElementById(id);
+const SAVE_KEY='bonjourEmpireSaveV1';
+let S=null; try{const raw=localStorage.getItem(SAVE_KEY); if(raw)S=C.migrate(JSON.parse(raw));}catch(e){}
+const R={started:false,paused:false,closeEntry:false,elapsed:0,spawnIn:0,driveIn:60,onlineIn:90,customers:[],cars:[],jobs:[],floats:[],particles:[],
+ cam:{x:0,y:40,z:1,vx:0,vy:0},hoverTile:null,hearts:[],sparks:[],placing:null,moving:null,selectedUid:null,openCustomerId:null,cart:[],greeted:{},dirty:{},van:0,autoTimer:0,saveTimer:0,time:0};
+if(S&&S.activeDay){R.started=true;R.elapsed=S.activeDay.elapsed||0;}
+const fr=()=>S&&S.settings.lang==='fr'; const L=(en,f)=>fr()?f:en;
+const money=c=>'🪙 '+(c/100).toLocaleString(undefined,{maximumFractionDigits:c%100?2:0});
+function save(){if(!S)return;S.activeDay=R.started?{elapsed:R.elapsed}:null;try{localStorage.setItem(SAVE_KEY,JSON.stringify(S));}catch(e){}}
+function toast(msg,ms){const t=$('toast');t.textContent=msg;t.classList.remove('hidden');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.add('hidden'),ms||2600);}
+function sfx(name){if(S&&S.settings.sfx&&window.BEAudio)BEAudio[name](S.settings.volume*0.15);}
+function speak(text,lang,slow){try{if(!window.speechSynthesis)return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);
+ u.lang=lang==='fr'?'fr-CA':'en-CA';u.rate=(S.settings.speechRate||0.9)*(slow?0.65:1);speechSynthesis.speak(u);}catch(e){}}
+function newDayStats(){return {opening:S.coins,arrived:0,served:0,abandoned:0,cancelled:0,orders:0,correct:0,waitTotal:0,satTotal:0,wasted:0,
+ conversations:0,learningBonus:0,mistakesCorrected:0,deductions:{},deductionTotal:0,vocabStart:Object.keys(S.vocab||{}).length,
+ invOpen:Object.assign({},S.inventory),langStart:Object.assign({},S.langStats)};}
+function ensureStats(){if(!S.dayStats)S.dayStats=newDayStats();}
+function hud(){if(!S)return;$('hudCoins').textContent=money(S.coins);$('hudDay').textContent=L('Day ','Jour ')+S.day;
+ $('hudRating').textContent='★ '+S.reputation.toFixed(1);$('hudRush').textContent='Rush '+S.rush+' • Lv '+S.level;
+ const q=R.customers.filter(c=>c.state==='queue').length,ready=R.jobs.filter(j=>j.ready).length;
+ const next=R.customers.find(c=>c.state==='queue')||R.cars.find(c=>c.state==='queue');
+ const conv=(S.dayStats&&S.dayStats.conversations)||0;
+ $('hudStatus').textContent=!R.started?L('Prepare, then Start Day','Préparez, puis commencez'):R.paused?L('Paused','Pause'):
+  (ready?'✓ '+L('You serve: order ready!','À vous de servir : commande prête !')
+   :next&&!R.openCustomerId?('💬 '+L('Your turn to talk: ','À vous de parler : ')+next.name)
+   :q?('👥 '+q+' '+L('waiting for you','vous attendent')):L('Open','Ouvert'))
+  +' • 🎓 '+conv+'/'+C.CONFIG.dailyLearningGoal;
+ $('btnStartDay').classList.toggle('hidden',R.started);
+ ['btnPause','btnCloseEntry','btnEndDay'].forEach(id=>$(id).classList.toggle('hidden',!R.started));
+ $('btnPause').textContent=R.paused?'▶ Resume':'⏸ Pause';
+ $('btnCloseEntry').textContent=R.closeEntry?L('Reopen Entry','Rouvrir'):L('Close Entry','Fermer l’entrée');
+ $('btnSpeed').textContent=S.settings.speed+'×';
+ const on=(S.onlineOrders||[]).filter(o=>o.state==='new').length;const b=$('onlineBadge');b.textContent=on;b.classList.toggle('hidden',!on);}
+function sheet(title,html){$('sheetTitle').textContent=title;$('sheetBody').innerHTML=html;$('sheet').classList.remove('hidden');}
+function closeSheet(){$('sheet').classList.add('hidden');R.openCustomerId=null;}
+$('sheetClose').onclick=closeSheet;
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+/* ---------- customers & orders ---------- */
+const SKIN=['#f2c9a0','#c68642','#8d5524','#ffdbac','#e0ac69'],SHIRT=['#e74c3c','#3498db','#27ae60','#f39c12','#9b59b6','#16a085','#e67e22','#ec407a'];
+function makeCustomer(channel){const diff=S.settings.difficulty;const prof=C.makeProfile(S);
+ const group=Math.random()<0.07;
+ const order=prof.regular&&prof.regular.usual?JSON.parse(JSON.stringify(prof.regular.usual))
+   :C.generateOrderBiased(S,diff,S.event?S.event.bias:null,group);
+ const base=(diff==='A1'?1500:diff==='A2'?1200:900)*prof.personality.patience; // Learning-First: time to listen & think
+ const c={id:C.uid('cust'),name:prof.name,channel:channel||'walkin',order,state:'enter',x:11.5,y:7.5,tx:6,ty:5.2,
+  patience:base,maxPatience:base,wait:0,skin:C.pick(SKIN),shirt:C.pick(SHIRT),hair:C.pick(['#2b1a12','#6b4423','#d9a441','#555','#111','#b03a2e']),
+  hairStyle:Math.floor(Math.random()*4),hat:Math.random()<0.18,bag:Math.random()<0.4,pants:C.pick(['#34495e','#5d4037','#2e4053','#6c3483','#117a65']),
+  personality:prof.personality,scenario:prof.scenario,preference:prof.preference,regular:!!prof.regular,group,
+  wantsSeat:Math.random()<0.55,attempts:0,bob:Math.random()*6};
+ ensureStats();S.dayStats.arrived++;S.totals.customers++;return c;}
+function queueSpot(i){return {x:6-Math.floor(i/3)*0.9,y:5.2+(i%3)*0.85};}
+function spawnWalkin(){if(R.customers.filter(c=>c.channel==='walkin').length>10)return;const c=makeCustomer('walkin');R.customers.push(c);sfx('bell');}
+function spawnCar(){const c=makeCustomer('drive');c.x=-2;c.y=9.6;c.state='driveEnter';c.color=C.pick(['#e74c3c','#3498db','#ecf0f1','#f39c12','#27ae60']);R.cars.push(c);sfx('car');}
+function spawnOnline(){S.onlineOrders=S.onlineOrders||[];const order=C.generateOrder(S,S.settings.difficulty);const lang=S.settings.customerLang;
+ const name=C.pick(C.NAMES);const msg=lang==='fr'?('Bonjour, je voudrais '+C.orderText(order,'fr')+'. Je passerai chercher ma commande dans dix minutes. Merci ! — '+name)
+  :('Hello, I would like '+C.orderText(order,'en')+'. I will pick it up in ten minutes. Thank you! — '+name);
+ S.onlineOrders.push({id:C.uid('on'),name,order,msg,state:'new',pickupIn:600});toast('📱 '+L('New online order','Nouvelle commande en ligne'));sfx('bell');save();hud();}
+function startProduction(cust,lines){const items=[];lines.forEach(l=>{for(let i=0;i<l.qty;i++)items.push({product:l.product,equip:C.PRODUCTS[l.product].equip,remaining:C.CONFIG.durations[l.product],state:'queued'});});
+ const job={id:C.uid('job'),customerId:cust.id,channel:cust.channel,lines:JSON.parse(JSON.stringify(lines)),items,ready:false};R.jobs.push(job);return job;}
+function serveJob(job,byOwner){if(!byOwner)return false; // OWNER ONLY: staff never serve or take payment
+ const cust=R.customers.concat(R.cars).find(c=>c.id===job.customerId)||(S.onlineOrders||[]).find(o=>o.id===job.customerId);
+ const lang=S.settings.customerLang;
+ C.consumeReserved(S,job.lines);
+ const expected=(cust&&(cust.expectedOrder||cust.order))||job.lines;
+ const wait=cust&&cust.wait?cust.wait:60;
+ const late=!!(cust&&cust.channel!=='online'&&(wait>900||(cust.maxPatience&&cust.patience<cust.maxPatience*0.25)));
+ const satPre=Math.max(1.5,Math.min(5,5-(wait/300)-((cust&&cust.attempts)?cust.attempts*0.3:0)
+   -(C.diffOrder(expected,job.lines).length*0.7)-(cust&&cust.complaintUnresolved?0.8:0)));
+ const tipRaw=cust&&cust.channel!=='online'?C.tipFor(cust,satPre,!!(cust&&cust.firstTry),C.orderTotal(expected)):0;
+ const bd=C.paymentBreakdown({lang,expectedLines:expected,deliveredLines:job.lines,
+   speech:(cust&&cust.speech)||{},firstTry:!!(cust&&cust.firstTry),tip:tipRaw,late,
+   complaintUnresolved:!!(cust&&cust.complaintUnresolved),
+   notApplicable:cust&&cust.channel==='online'?['greet','confirm']:[]});
+ // Ledger matches the breakdown the player sees, line for line.
+ C.tx(S,'sale',bd.price,'Order '+job.id,job.channel);
+ if(bd.deductionTotal)C.tx(S,'deduction',-bd.deductionTotal,'Coin deductions: '+bd.deductions.map(d=>d.code).join(', '),job.channel);
+ if(bd.bonusTotal)C.tx(S,'learning',bd.bonusTotal,'French speaking/learning bonus',job.channel);
+ if(bd.tip)C.tx(S,'tip',bd.tip,'Tip from '+(cust?cust.name:'customer'),job.channel);
+ ensureStats();
+ bd.deductions.forEach(d=>{const a=-d.amount;
+   S.dayStats.deductions[d.code]=(S.dayStats.deductions[d.code]||0)+a;
+   S.deductionTotals=S.deductionTotals||{};S.deductionTotals[d.code]=(S.deductionTotals[d.code]||0)+a;});
+ S.dayStats.deductionTotal=(S.dayStats.deductionTotal||0)+bd.deductionTotal;
+ S.dayStats.learningBonus=(S.dayStats.learningBonus||0)+bd.bonusTotal;
+ S.totals.served++;S.totals.earned+=bd.price-bd.deductionTotal;
+ if(C.gainXp(S,10+job.lines.length*2))toast('⭐ '+L('Café level up! Level ','Niveau supérieur ! Niveau ')+S.level);
+ if(cust&&cust.channel==='walkin'&&satPre>=4.5&&bd.perfect&&!S.regulars.some(r=>r.name===cust.name)&&Math.random()<0.35){
+   S.regulars.push({name:cust.name,usual:JSON.parse(JSON.stringify(expected))});
+   toast('⭐ '+cust.name+' '+L('became a regular!','est devenu un habitué !'));}
+ C.claimQuests(S).forEach(q=>toast('🏆 '+L('Goal complete: ','Objectif atteint : ')+(fr()?q.fr:q.en)+' +'+money(q.reward)));
+ R.jobs=R.jobs.filter(j=>j!==job);S.dayStats.served++;
+ S.dayStats.waitTotal+=wait;S.dayStats.satTotal+=satPre;
+ S.reputation=Math.max(1,Math.min(5,S.reputation*0.92+satPre*0.08));
+ R.floats.push({x:cust?cust.x:6,y:cust?cust.y:4,text:'+'+(bd.net/100),t:0,fly:true});
+ if(bd.perfect&&cust)R.hearts.push({x:cust.x,y:cust.y,t:0});
+ if(cust)cust.angry=bd.reaction==='unhappy';
+ sfx(bd.perfect?'coin':'ready');
+ if(cust&&cust.channel==='online'){cust.state='done';}
+ else if(cust){cust.state='served';cust.sat=satPre;maybeSeat(cust);}
+ save();hud();return bd;}
+const PAY_LABELS={
+ price:['Order price (full)','Prix de la commande (complet)'],
+ wrongProduct:['Wrong / missing product','Produit incorrect / manquant'],
+ wrongQuantity:['Wrong quantity','Quantité incorrecte'],
+ wrongSize:['Wrong size','Taille incorrecte'],wrongMilk:['Wrong milk','Lait incorrect'],
+ wrongSugar:['Wrong sugar','Sucre incorrect'],extraItem:['Extra item (waste)','Produit en trop (gaspillage)'],
+ late:['Late delivery','Livraison en retard'],
+ complaintUnresolved:['Complaint not resolved','Plainte non résolue'],
+ greetNotSpoken:['Greeting not spoken','Salutation non dite'],
+ greetUnclear:['Greeting not clear','Salutation peu claire'],
+ confirmNotSpoken:['Order not confirmed out loud','Commande non confirmée à voix haute'],
+ confirmUnclear:['Confirmation not clear','Confirmation peu claire'],
+ serveNotSpoken:['Serve phrase not spoken','Phrase de service non dite'],
+ serveUnclear:['Serve phrase not clear','Phrase de service peu claire'],
+ greetBonus:['Speaking bonus: greeting','Bonus de parole : salutation'],
+ confirmBonus:['Speaking bonus: confirmation','Bonus de parole : confirmation'],
+ serveBonus:['Speaking bonus: serving','Bonus de parole : service'],
+ firstTryBonus:['Bonus: POS correct first try','Bonus : caisse correcte du premier coup'],
+ tip:['Tip','Pourboire']};
+function showPayment(cust,bd,after){if(!bd){closeSheet();return;}
+ const face=bd.perfect?'😍':bd.reaction==='unhappy'?'😠':'😐';
+ sheet('🧾 '+L('Payment — coin breakdown','Paiement — détail des pièces'),
+ '<div class="speech">'+face+' « '+esc(bd.customerLine)+' »</div>'+
+ (bd.perfect?'<p class="good" style="font-size:18px">⭐ '+L('Perfect order — full coins!','Commande parfaite — pièces complètes !')+'</p>'
+   :'<p class="warn">'+L('Not exactly as expected — coins were cut below, with the reason for each cut. Fix that next time to get full coins.',
+     'Pas exactement comme prévu — des pièces ont été retirées ci-dessous, avec la raison de chaque retrait.')+'</p>')+
+ '<table>'+bd.lines.map(l=>'<tr><td>'+(PAY_LABELS[l.code]?L(PAY_LABELS[l.code][0],PAY_LABELS[l.code][1]):l.code)+
+   (l.line?' — '+esc(C.describeLine(l.line,S.settings.lang)):'')+
+   (l.selfReported?' <span class="sub">('+L('self-reported, mic not assessed — half bonus','déclaré par vous, micro non évalué — demi-bonus')+')</span>':'')+
+   '</td><td style="text-align:right" class="'+(l.amount<0?'warn':'good')+'">'+(l.amount<0?'−':'+')+money(Math.abs(l.amount))+'</td></tr>').join('')+
+ '<tr><td><b>'+L('You receive','Vous recevez')+'</b></td><td style="text-align:right"><b>'+money(bd.net)+'</b></td></tr></table>'+
+ '<div class="row"><button class="primary" id="payDoneBtn">'+L('Done','Terminé')+'</button></div>');
+ $('payDoneBtn').onclick=()=>{if(after)after();else closeSheet();};}
+/* ---- SPEAKING component: mic only. No typing, no phrase chips. ---- */
+function speakingHTML(prefix,target,lang,title){
+ const beginner=['A1','A2'].includes(S.settings.difficulty)||S.settings.hints;
+ const srAvailable=!!(window.SpeechRecognition||window.webkitSpeechRecognition);
+ return '<div class="speakBox" id="'+prefix+'Box"><h3>🎤 '+(title||L('Your turn to speak','À vous de parler'))+'</h3>'+
+ '<p class="sub">'+L('Speaking means speaking: tap the microphone and say it out loud. Typing is not accepted here.',
+   'Parler veut dire parler : touchez le micro et dites-le à voix haute. Écrire n’est pas accepté ici.')+'</p>'+
+ (beginner?'<div class="speech targetPhrase">« '+esc(target)+' »</div>'
+   :'<div class="speech targetPhrase hidden" id="'+prefix+'Target">« '+esc(target)+' »</div>'+
+    '<div class="row"><button id="'+prefix+'Show" class="secondaryBtn">'+L('Show phrase (hint)','Montrer la phrase (indice)')+'</button></div>')+
+ '<div class="row"><button id="'+prefix+'Example">🔊 '+L('Listen to example','Écouter l’exemple')+'</button>'+
+ '<button id="'+prefix+'Mic" class="primary micBtn">🎤 '+L('Tap & speak','Toucher et parler')+'</button></div>'+
+ '<div id="'+prefix+'Feedback" class="sub"></div>'+
+ (srAvailable?'':'<p class="warn">⚠ '+L('Microphone speech recognition is not available in this browser. Check microphone permission, or open the game in Safari from your Home Screen icon.',
+   'La reconnaissance vocale n’est pas disponible dans ce navigateur. Vérifiez l’autorisation du micro ou ouvrez le jeu dans Safari depuis l’écran d’accueil.')+'</p>')+
+ '<div class="row"><button id="'+prefix+'Continue" class="primary hidden">'+L('Continue','Continuer')+'</button>'+
+ '<button id="'+prefix+'Self" class="secondaryBtn '+(srAvailable?'hidden':'')+'">'+
+ L('Mic not working — I spoke aloud (self-reported)','Micro en panne — j’ai parlé à voix haute (déclaré)')+'</button></div></div>';
+}
+function bindSpeaking(prefix,cfg){
+ const lang=cfg.lang;let result=null,transcript='';
+ const fb=()=>$(prefix+'Feedback'),cont=()=>$(prefix+'Continue'),selfBtn=()=>$(prefix+'Self');
+ const showResult=r=>{result=r;
+   const pct=Math.round(r.score*100);
+   fb().innerHTML=(r.selfReported
+     ?'<span class="warn">🎤 '+L('Self-reported: recorded as spoken by you, NOT assessed by microphone. Speaking bonus is halved.',
+        'Déclaré par vous : non évalué par le micro. Bonus de parole réduit de moitié.')+'</span>'
+     :'<b>'+L('Heard:','Entendu :')+'</b> « '+esc(r.heard||'—')+' »<br>'+
+      (r.score>=0.8?'<span class="good">✓ '+L('Clear!','Clair !')+' ('+pct+'%)</span>'
+       :r.score>=0.4?'<span class="warn">◐ '+L('Partly clear','Partiellement clair')+' ('+pct+'%). '+
+          L('Missing words: ','Mots manquants : ')+esc(r.missing.join(', '))+' — '+
+          L('try again, or continue (coins may be cut).','réessayez, ou continuez (pièces possiblement retirées).')+'</span>'
+       :'<span class="warn">✗ '+L('Not clear yet','Pas encore clair')+' ('+pct+'%). '+
+          L('Expected words: ','Mots attendus : ')+esc(r.missing.join(', '))+' — '+
+          L('listen to the example and try again. Unlimited retries.','écoutez l’exemple et réessayez. Essais illimités.')+'</span>'));
+   cont().classList.remove('hidden');
+   cont().textContent=(r.score>=0.8||r.selfReported)?L('Continue','Continuer')
+     :L('Continue anyway (coins may be cut)','Continuer quand même (pièces possiblement retirées)');
+ };
+ const ex=$(prefix+'Example');if(ex)ex.onclick=()=>speak(cfg.target,lang);
+ const show=$(prefix+'Show');if(show)show.onclick=()=>{const t=$(prefix+'Target');if(t)t.classList.remove('hidden');show.classList.add('hidden');};
+ const mic=$(prefix+'Mic');
+ if(mic)mic.onclick=()=>{const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+   if(!SR){fb().innerHTML='<span class="warn">⚠ '+L('Microphone speech recognition is not available in this browser. Check microphone permission, or open the game in Safari from your Home Screen icon. Typing is not accepted for speaking — use the emergency self-report below only if the mic truly cannot work.',
+     'Reconnaissance vocale non disponible dans ce navigateur. Vérifiez l’autorisation du micro ou ouvrez dans Safari depuis l’écran d’accueil.')+'</span>';
+     selfBtn().classList.remove('hidden');return;}
+   try{const r=new SR();r.lang=lang==='fr'?'fr-FR':'en-CA';r.interimResults=true;r.maxAlternatives=1;
+     transcript='';mic.classList.add('listening');mic.textContent='🔴 '+L('Listening… speak now','Écoute… parlez maintenant');
+     fb().innerHTML='🎤 '+L('Listening…','Écoute…');
+     r.onresult=e=>{transcript='';for(let i=0;i<e.results.length;i++)transcript+=e.results[i][0].transcript+' ';
+       fb().innerHTML='🎤 <b>'+L('Heard:','Entendu :')+'</b> « '+esc(transcript.trim())+' »';};
+     r.onerror=e=>{mic.classList.remove('listening');mic.textContent='🎤 '+L('Tap & speak again','Toucher et reparler');
+       fb().innerHTML='<span class="warn">⚠ '+L('Microphone failed ('+((e&&e.error)||'error')+'). Allow microphone permission for Safari, check you are on the HTTPS game link / Home Screen app, then try again. Typing is not accepted for speaking.',
+         'Échec du micro. Autorisez le micro pour Safari, puis réessayez.')+'</span>';
+       selfBtn().classList.remove('hidden');};
+     r.onend=()=>{mic.classList.remove('listening');mic.textContent='🎤 '+L('Tap & speak again','Toucher et reparler');
+       const heard=transcript.trim();
+       if(!heard){if(!result)fb().innerHTML='<span class="warn">'+L('I heard nothing. Tap the mic and speak clearly, close to the phone.','Je n’ai rien entendu. Touchez le micro et parlez clairement.');return;}
+       const v=cfg.validate?cfg.validate(heard):C.validateSpeech(cfg.step,heard,lang,cfg.ctx||{});
+       S.langStats.speaking++;S.langStats.attempts++;
+       if(v.ok)S.langStats.correct++;
+       else S.mistakes.push({type:'speaking-'+cfg.step,heard,missing:v.missing,day:S.day});
+       save();showResult(v);};
+     r.start();
+   }catch(e){fb().innerHTML='<span class="warn">⚠ '+L('Microphone could not start. Check Safari microphone permission.','Le micro n’a pas pu démarrer.')+'</span>';
+     selfBtn().classList.remove('hidden');}};
+ const sb=selfBtn();
+ if(sb)sb.onclick=()=>{S.langStats.speaking++;S.langStats.attempts++;
+   showResult({step:cfg.step,score:0.5,ok:false,found:[],missing:[],heard:'',selfReported:true,assessed:false});save();};
+ const cb=cont();
+ if(cb)cb.onclick=()=>{if(result)cfg.onDone(result);};
+}
+function maybeSeat(c){const tables=S.placed.filter(p=>{const cat=C.CATALOG.find(x=>x.id===p.type);return cat&&cat.seats&&!R.dirty[p.uid]&&!R.customers.some(o=>o.seatUid===p.uid);});
+ if(c.wantsSeat&&tables.length&&c.channel==='walkin'){const t=tables[0];c.seatUid=t.uid;c.state='toSeat';c.tx=t.x+0.7;c.ty=t.y+0.4;c.sitIn=240;}
+ else{c.state='leave';c.tx=11.5;c.ty=7.5;}}
+function abandon(c){ensureStats();S.dayStats.abandoned++;const job=R.jobs.find(j=>j.customerId===c.id);
+ if(job){if(job.ready||job.items.some(i=>i.state!=='queued')){C.consumeReserved(S,job.lines);S.dayStats.wasted++;}else C.releaseReserved(S,job.lines);R.jobs=R.jobs.filter(j=>j!==job);}
+ c.state='leave';c.tx=c.channel==='drive'?14:11.5;c.ty=c.channel==='drive'?9.6:7.5;c.angry=true;toast('😠 '+c.name+' '+L('left waiting too long','est parti'));save();}
+/* ---------- tick ---------- */
+let last=performance.now();
+function tick(now){requestAnimationFrame(tick);const dt=Math.min(0.05,(now-last)/1000);last=now;R.time+=dt;
+ if(S){const gdt=dt*C.CONFIG.gameSecondsPerRealSecond*S.settings.speed;
+  // construction + deliveries run in preparation too; everything freezes when app closed
+  S.placed.forEach(p=>{if(p.buildLeft>0){p.buildLeft=Math.max(0,p.buildLeft-gdt);
+   if(p.buildLeft===0){R.sparks.push({x:p.x+0.5,y:p.y+0.5,t:0});toast('✨ '+L('Construction complete!','Construction terminée !'));sfx('ready');}}});
+  (S.incoming||[]).forEach(d=>d.eta-=gdt);
+  const arrived=(S.incoming||[]).filter(d=>d.eta<=0);
+  if(arrived.length){arrived.forEach(d=>{Object.keys(d.items).forEach(k=>S.inventory[k]=(S.inventory[k]||0)+d.items[k]);});S.incoming=S.incoming.filter(d=>d.eta>0);R.van=6;toast('🚚 '+L('Supplier delivery arrived!','Livraison arrivée !'));sfx('ready');save();}
+  if(R.van>0)R.van-=dt;
+  if(R.started&&!R.paused){R.elapsed+=gdt;ensureStats();
+   if(!R.closeEntry){R.spawnIn-=gdt;if(R.spawnIn<=0){spawnWalkin();const iv=C.CONFIG.rushIntervals[S.rush];R.spawnIn=C.ri(iv[0],iv[1])*(1-Math.min(0.25,C.appeal(S)*0.01))*(S.event?S.event.spawn:1);}
+    if(S.placed.some(p=>p.type==='drive_through'&&!p.buildLeft)){R.driveIn-=gdt;if(R.driveIn<=0){spawnCar();R.driveIn=C.ri(120,240)/Math.max(1,S.rush*0.7);}}
+    if(S.placed.some(p=>p.type==='online_pickup'&&!p.buildLeft)){R.onlineIn-=gdt;if(R.onlineIn<=0){spawnOnline();R.onlineIn=C.ri(180,360);}}}
+   updatePeople(gdt);updateProduction(gdt);updateEmployees(gdt);
+  }
+  R.floats.forEach(f=>{f.t+=dt;f.y-=dt*0.5;});R.floats=R.floats.filter(f=>f.t<1.6);
+  R.hearts.forEach(h=>h.t+=dt);R.hearts=R.hearts.filter(h=>h.t<1.8);
+  R.sparks.forEach(h=>h.t+=dt);R.sparks=R.sparks.filter(h=>h.t<1.2);
+  if(pointers.size===0&&(Math.abs(R.cam.vx)>0.1||Math.abs(R.cam.vy)>0.1)){R.cam.x+=R.cam.vx;R.cam.y+=R.cam.vy;R.cam.vx*=0.92;R.cam.vy*=0.92;}
+  R.saveTimer+=dt;if(R.saveTimer>5){R.saveTimer=0;save();hud();}
+ }
+ draw();}
+function moveToward(c,gdt,speed){const dx=c.tx-c.x,dy=c.ty-c.y,d=Math.hypot(dx,dy);if(d<0.08)return true;
+ const step=Math.min(d,speed*gdt/60);c.x+=dx/d*step;c.y+=dy/d*step;c.moving=true;return false;}
+function updatePeople(gdt){const queue=R.customers.filter(c=>c.state==='queue'||c.state==='enter');
+ R.customers.slice().forEach(c=>{c.moving=false;
+  if(c.state==='enter'){const i=Math.max(0,queue.indexOf(c));const s=queueSpot(i);c.tx=s.x;c.ty=s.y;if(moveToward(c,gdt,55))c.state='queue';}
+  else if(c.state==='queue'){const i=queue.filter(x=>x.state==='queue').indexOf(c);const s=queueSpot(Math.max(0,i));c.tx=s.x;c.ty=s.y;moveToward(c,gdt,40);}
+  else if(c.state==='toSeat'){if(moveToward(c,gdt,50))c.state='sit';}
+  else if(c.state==='sit'){c.sitIn-=gdt;if(c.sitIn<=0){if(c.seatUid)R.dirty[c.seatUid]=true;c.seatUid=null;c.state='leave';c.tx=11.5;c.ty=7.5;}}
+  else if(c.state==='leave'){if(moveToward(c,gdt,60))R.customers=R.customers.filter(x=>x!==c);}
+  if(['enter','queue','waitFood'].includes(c.state)){c.wait+=gdt;
+   c.patience-=gdt*C.patienceDrain(S,c.id,R.openCustomerId); // protected while you talk
+   if(c.patience<=0)abandon(c);}});
+ R.cars.slice().forEach((c,i)=>{c.moving=false;const spotX=8.5-i*2.2;
+  if(c.state==='driveEnter'){c.tx=spotX;c.ty=9.6;if(moveToward(c,gdt,70))c.state='queue';}
+  else if(c.state==='queue'){c.tx=spotX;moveToward(c,gdt,50);c.wait+=gdt;c.patience-=gdt*C.patienceDrain(S,c.id,R.openCustomerId);if(c.patience<=0)abandon(c);}
+  else if(c.state==='waitFood'){c.wait+=gdt;c.patience-=gdt*C.patienceDrain(S,c.id,R.openCustomerId);if(c.patience<=0)abandon(c);}
+  else if(c.state==='leave'){c.tx=15;if(moveToward(c,gdt,90))R.cars=R.cars.filter(x=>x!==c);}});}
+function updateProduction(gdt){
+ const activeBy={};R.jobs.forEach(j=>j.items.forEach(i=>{if(i.state==='active')activeBy[i.equip]=(activeBy[i.equip]||0)+1;}));
+ R.jobs.forEach(j=>{j.items.forEach(i=>{if(i.state==='queued'&&(activeBy[i.equip]||0)<C.productionCapacity(S,i.equip)){i.state='active';activeBy[i.equip]=(activeBy[i.equip]||0)+1;}
+   if(i.state==='active'){i.remaining-=gdt*C.productionSpeed(S,i.equip);if(i.remaining<=0)i.state='done';}});
+  if(!j.ready&&j.items.every(i=>i.state==='done')){j.ready=true;sfx('ready');toast('✓ '+L('Order ready to serve','Commande prête'));}});}
+function updateEmployees(gdt){R.autoTimer-=gdt;if(R.autoTimer>0)return;R.autoTimer=20; // every 5 real sec at 1x
+ // SUPPORT ONLY. Staff never greet, take orders, use POS, serve or collect payment.
+ // Every customer waits for YOU. That is the whole point of the game.
+ const roles=C.activeStaff(S).map(e=>e.role);
+ if(roles.includes('cleaner')){const d=Object.keys(R.dirty)[0];if(d){delete R.dirty[d];toast('✨ '+L('Cleaner cleaned a table','Table nettoyée'));}}
+ if(roles.includes('assistant')){
+   const j=R.jobs.find(x=>x.ready&&!x.onTray);
+   if(j){j.onTray=true;toast('🛎 '+L('Assistant put the order on the tray — you serve it','Commande sur le plateau — à vous de servir'));}
+   const low=Object.keys(C.INGREDIENTS).filter(k=>C.available(S,k)<=1&&(S.inventory[k]||0)>=0&&k==='coffee');
+   if(low.length&&R.started&&!R.lowWarned){R.lowWarned=true;toast('⚠ '+L('Assistant: coffee is almost out!','Assistant : presque plus de café !'));}
+   if(!low.length)R.lowWarned=false;
+ }
+ save();hud();}
+/* ---------- isometric rendering ---------- */
+const cv=$('game'),ctx=cv.getContext('2d');let W=0,H=0,DPR=1;
+function resize(){DPR=Math.min(2,window.devicePixelRatio||1);W=innerWidth;H=innerHeight;cv.width=W*DPR;cv.height=H*DPR;}
+addEventListener('resize',resize);resize();
+const TW=64,TH=32;
+function iso(x,y,z){return {x:W/2+R.cam.x+(x-y)*TW/2*R.cam.z,y:H*0.16+R.cam.y+(x+y)*TH/2*R.cam.z-(z||0)*R.cam.z};}
+function tilePoly(x,y,fill,stroke){const a=iso(x,y),b=iso(x+1,y),c=iso(x+1,y+1),d=iso(x,y+1);ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.lineTo(c.x,c.y);ctx.lineTo(d.x,d.y);ctx.closePath();ctx.fillStyle=fill;ctx.fill();if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=1;ctx.stroke();}}
+function box(x,y,w,d,h,top,left,right){const z=h*R.cam.z;const p=[iso(x,y),iso(x+w,y),iso(x+w,y+d),iso(x,y+d)];
+ ctx.beginPath();ctx.moveTo(p[3].x,p[3].y);ctx.lineTo(p[2].x,p[2].y);ctx.lineTo(p[2].x,p[2].y-z);ctx.lineTo(p[3].x,p[3].y-z);ctx.closePath();ctx.fillStyle=left;ctx.fill();
+ ctx.beginPath();ctx.moveTo(p[1].x,p[1].y);ctx.lineTo(p[2].x,p[2].y);ctx.lineTo(p[2].x,p[2].y-z);ctx.lineTo(p[1].x,p[1].y-z);ctx.closePath();ctx.fillStyle=right;ctx.fill();
+ ctx.beginPath();p.forEach((q,i)=>i?ctx.lineTo(q.x,q.y-z):ctx.moveTo(q.x,q.y-z));ctx.closePath();ctx.fillStyle=top;ctx.fill();}
+function ellipse(x,y,rx,ry,fill){ctx.beginPath();ctx.ellipse(x,y,rx,ry,0,0,7);ctx.fillStyle=fill;ctx.fill();}
+function drawPerson(c){const p=iso(c.x,c.y);const z=R.cam.z,bob=c.moving?Math.abs(Math.sin(R.time*10+c.bob))*3*z:Math.sin(R.time*2+c.bob)*0.7*z;
+ ellipse(p.x,p.y+2,13*z,5*z,'rgba(0,0,0,.25)');
+ const leg=c.moving?Math.sin(R.time*10+c.bob)*7*z:3*z;
+ ctx.strokeStyle=c.pants||'#34495e';ctx.lineWidth=5*z;ctx.lineCap='round';
+ if(c.state==='sit'){ctx.beginPath();ctx.moveTo(p.x-4*z,p.y-16*z);ctx.lineTo(p.x-12*z,p.y-8*z);ctx.lineTo(p.x-12*z,p.y);
+  ctx.moveTo(p.x+4*z,p.y-16*z);ctx.lineTo(p.x+12*z,p.y-8*z);ctx.lineTo(p.x+12*z,p.y);ctx.stroke();}
+ else{ctx.beginPath();ctx.moveTo(p.x,p.y-20*z-bob);ctx.lineTo(p.x-leg,p.y);ctx.moveTo(p.x,p.y-20*z-bob);ctx.lineTo(p.x+leg,p.y);ctx.stroke();}
+ ctx.fillStyle=c.shirt;ctx.beginPath();ctx.roundRect(p.x-9*z,p.y-42*z-bob,18*z,24*z,7*z);ctx.fill();
+ if(c.apron){ctx.fillStyle='#fff7ec';ctx.beginPath();ctx.roundRect(p.x-6*z,p.y-38*z-bob,12*z,18*z,4*z);ctx.fill();
+  ctx.fillStyle='#c0392b';ctx.fillRect(p.x-6*z,p.y-38*z-bob,12*z,3*z);}
+ if(c.bag){ctx.fillStyle='#8d5a2b';ctx.beginPath();ctx.roundRect(p.x+10*z,p.y-30*z-bob,9*z,12*z,3*z);ctx.fill();}
+ ctx.strokeStyle=c.skin;ctx.lineWidth=4.5*z;ctx.beginPath();ctx.moveTo(p.x-8*z,p.y-38*z-bob);ctx.lineTo(p.x-13*z,p.y-24*z-bob+(c.moving?-leg*0.5:0));
+ ctx.moveTo(p.x+8*z,p.y-38*z-bob);ctx.lineTo(p.x+13*z,p.y-24*z-bob+(c.moving?leg*0.5:0));ctx.stroke();
+ ellipse(p.x,p.y-50*z-bob,8.5*z,9.5*z,c.skin);
+ ctx.fillStyle=c.hair;ctx.beginPath();ctx.ellipse(p.x,p.y-55*z-bob,8.5*z,5.5*z,0,Math.PI,0);ctx.fill();
+ if(c.hairStyle===1){ctx.fillRect(p.x-10*z,p.y-56*z-bob,4*z,16*z);ctx.fillRect(p.x+6*z,p.y-56*z-bob,4*z,16*z);}
+ if(c.hairStyle===2)ellipse(p.x,p.y-62*z-bob,4.5*z,4.5*z,c.hair);
+ if(c.hat){ctx.fillStyle='#f39c12';ctx.beginPath();ctx.ellipse(p.x,p.y-58*z-bob,12*z,3.5*z,0,0,7);ctx.fill();
+  ctx.beginPath();ctx.roundRect(p.x-7*z,p.y-66*z-bob,14*z,8*z,4*z);ctx.fill();}
+ ctx.fillStyle='#222';ellipse(p.x-3*z,p.y-50*z-bob,1.1*z,1.4*z,'#222');ellipse(p.x+3*z,p.y-50*z-bob,1.1*z,1.4*z,'#222');
+ ctx.strokeStyle='#7a3b1e';ctx.lineWidth=1.4*z;ctx.beginPath();
+ if(c.angry)ctx.arc(p.x,p.y-42*z-bob,3.5*z,Math.PI*1.15,Math.PI*1.85);else ctx.arc(p.x,p.y-46*z-bob,3.5*z,0.15*Math.PI,0.85*Math.PI);ctx.stroke();
+ // attention bubble
+ const job=R.jobs.find(j=>j.customerId===c.id);
+ let icon=null,col='#f1c40f';
+ if(job&&job.ready){icon='✓';col='#27ae60';}else if(c.state==='queue'){icon='!';col=c.patience<c.maxPatience*0.3?'#e74c3c':c.patience<c.maxPatience*0.6?'#e67e22':'#f1c40f';}
+ else if(c.state==='waitFood'){icon='◷';col='#3498db';}
+ if(icon){const by=p.y-78*z+Math.sin(R.time*4+c.bob)*2*z;ellipse(p.x,by,11*z,11*z,col);ctx.strokeStyle='#fff';ctx.lineWidth=2*z;ctx.stroke();
+  ctx.fillStyle='#fff';ctx.font='bold '+14*z+'px system-ui';ctx.textAlign='center';ctx.fillText(icon,p.x,by+5*z);}
+ if(c.state==='queue'||c.state==='waitFood'){const w=30*z;ctx.fillStyle='rgba(0,0,0,.35)';ctx.fillRect(p.x-w/2,p.y-68*z,w,4*z);
+  ctx.fillStyle=c.patience>c.maxPatience*0.5?'#2ecc71':'#e74c3c';ctx.fillRect(p.x-w/2,p.y-68*z,w*Math.max(0,c.patience/c.maxPatience),4*z);}}
+function drawCar(c){const p=iso(c.x,c.y);const z=R.cam.z;ellipse(p.x,p.y+4,52*z,14*z,'rgba(0,0,0,.3)');
+ box(c.x-0.9,c.y-0.35,1.8,0.7,20,c.color,c.color,c.color);
+ const top=iso(c.x,c.y);ctx.fillStyle='rgba(180,225,255,.9)';ctx.beginPath();ctx.roundRect(top.x-24*z,top.y-38*z,48*z,20*z,8*z);ctx.fill();
+ ctx.fillStyle=c.color;ctx.beginPath();ctx.roundRect(top.x-28*z,top.y-24*z,56*z,10*z,5*z);ctx.fill();
+ [-34,34].forEach(dx=>{ellipse(top.x+dx*z,top.y-2*z,9*z,9*z,'#1c1c1c');ellipse(top.x+dx*z,top.y-2*z,4*z,4*z,'#bbb');
+  ctx.strokeStyle='#888';ctx.lineWidth=1.5*z;const a=R.time*6;ctx.beginPath();
+  ctx.moveTo(top.x+dx*z+Math.cos(a)*7*z,top.y-2*z+Math.sin(a)*7*z);ctx.lineTo(top.x+dx*z-Math.cos(a)*7*z,top.y-2*z-Math.sin(a)*7*z);ctx.stroke();});
+ ellipse(top.x+52*z,top.y-16*z,5*z,4*z,'#fff9c4');ellipse(top.x-52*z,top.y-16*z,4*z,3.5*z,'#e74c3c');
+ ctx.fillStyle='rgba(255,249,196,.18)';ctx.beginPath();ctx.moveTo(top.x+54*z,top.y-16*z);ctx.lineTo(top.x+95*z,top.y-6*z);ctx.lineTo(top.x+95*z,top.y+8*z);ctx.closePath();ctx.fill();
+ const job=R.jobs.find(j=>j.customerId===c.id);let icon=c.state==='queue'?'!':job&&job.ready?'✓':null;
+ if(icon){ellipse(top.x,top.y-58*z,12*z,12*z,icon==='✓'?'#27ae60':'#f1c40f');ctx.fillStyle='#fff';ctx.font='bold '+15*z+'px system-ui';ctx.textAlign='center';ctx.fillText(icon,top.x,top.y-53*z);}}
+function drawObject(p){const z=R.cam.z,c=iso(p.x+0.5,p.y+0.5);const t=p.type;
+ const shadow=()=>ellipse(c.x,c.y+3,24*z,8*z,'rgba(0,0,0,.22)');shadow();
+ if(t==='counter'){box(p.x,p.y+0.15,1,0.7,34,'#a9713f','#7a4a24','#8d5a2b');ctx.fillStyle='#ffe9c9';ctx.font='bold '+11*z+'px system-ui';ctx.textAlign='center';ctx.fillText('☕',c.x,c.y-18*z);}
+ else if(t==='pos'){box(p.x+0.2,p.y+0.2,0.6,0.6,30,'#34495e','#22303c','#2c3e50');const s=iso(p.x+0.5,p.y+0.5);ctx.fillStyle='#7bed9f';ctx.fillRect(s.x-10*z,s.y-44*z,20*z,13*z);ctx.fillStyle='#14532d';ctx.font='bold '+8*z+'px system-ui';ctx.textAlign='center';ctx.fillText('$',s.x,s.y-34*z);}
+ else if(t==='coffee_machine'||t==='tea_station'){const col=t==='coffee_machine'?'#8e44ad':'#16a085';box(p.x+0.15,p.y+0.15,0.7,0.7,42,col,'#5b2c6f','#6c3483');
+  ellipse(c.x,c.y-20*z,7*z,7*z,'#f5e6cc');ctx.fillStyle='#6f3b17';ctx.fillRect(c.x-5*z,c.y-22*z,10*z,4*z);
+  if(S.settings.graphics!=='low')for(let i=0;i<3;i++){const ph=(R.time*0.7+i/3)%1;ctx.strokeStyle='rgba(255,255,255,'+(0.75*(1-ph))+')';ctx.lineWidth=2.5*z;
+   ctx.beginPath();ctx.moveTo(c.x+(i-1)*6*z,c.y-46*z);ctx.quadraticCurveTo(c.x+(i-1)*9*z,c.y-(56+ph*18)*z,c.x+(i-1)*5*z,c.y-(66+ph*22)*z);ctx.stroke();}}
+ else if(t==='sandwich_station'){box(p.x+0.1,p.y+0.2,0.8,0.6,32,'#f7dc6f','#b7950b','#d4ac0d');ellipse(c.x,c.y-34*z,13*z,6*z,'#fff');ellipse(c.x,c.y-36*z,10*z,4*z,'#82e0aa');}
+ else if(t==='oven'){box(p.x+0.12,p.y+0.12,0.76,0.76,40,'#e67e22','#935116','#ba4a00');ctx.fillStyle='#f9e79f';ctx.fillRect(c.x-13*z,c.y-34*z,26*z,15*z);ellipse(c.x,c.y-27*z,8*z,4*z,'#d68910');}
+ else if(t==='fridge'){box(p.x+0.2,p.y+0.1,0.6,0.8,58,'#d6eaf8','#85c1e9','#aed6f1');}
+ else if(t==='shelf'){box(p.x+0.1,p.y+0.25,0.8,0.5,44,'#a9713f','#7a4a24','#8d5a2b');['#e74c3c','#f1c40f','#2ecc71'].forEach((col,i)=>{ctx.fillStyle=col;ctx.fillRect(c.x-16*z+i*12*z,c.y-42*z,9*z,12*z);});}
+ else if(t==='table'||t==='outdoor'){ellipse(c.x,c.y-24*z,24*z,11*z,'#fff7ec');ctx.strokeStyle='#a9713f';ctx.lineWidth=3*z;ctx.stroke();
+  ctx.strokeStyle='#7a4a24';ctx.beginPath();ctx.moveTo(c.x,c.y-22*z);ctx.lineTo(c.x,c.y);ctx.stroke();
+  [-30,30].forEach(dx=>{ctx.fillStyle='#c0392b';ctx.beginPath();ctx.roundRect(c.x+dx*z-8*z,c.y-24*z,16*z,18*z,4*z);ctx.fill();});
+  if(R.dirty[p.uid]){ellipse(c.x,c.y-52*z,11*z,11*z,'#e67e22');ctx.fillStyle='#fff';ctx.font='bold '+12*z+'px system-ui';ctx.textAlign='center';ctx.fillText('✦',c.x,c.y-48*z);}}
+ else if(t==='booth'||t==='sofa'){box(p.x+0.05,p.y+0.25,0.9,0.55,30,'#c0392b','#922b21','#a93226');box(p.x+0.05,p.y+0.05,0.9,0.25,44,'#e74c3c','#922b21','#c0392b');}
+ else if(t==='drive_through'){box(p.x+0.2,p.y+0.2,0.6,0.6,52,'#f39c12','#935116','#ba4a00');ctx.fillStyle='#fff';ctx.font='bold '+15*z+'px system-ui';ctx.textAlign='center';ctx.fillText('🚗',c.x,c.y-34*z);}
+ else if(t==='online_pickup'){box(p.x+0.1,p.y+0.2,0.8,0.6,36,'#2980b9','#1a5276','#21618c');ctx.fillStyle='#fff';ctx.font='bold '+14*z+'px system-ui';ctx.textAlign='center';ctx.fillText('📱',c.x,c.y-22*z);}
+ else if(t==='land'){tilePoly(p.x,p.y,'rgba(46,204,113,.35)','#27ae60');}
+ else if(t==='plant'||t==='tree'){const h=t==='tree'?1.7:1;ctx.strokeStyle='#6b4423';ctx.lineWidth=5*z;ctx.beginPath();ctx.moveTo(c.x,c.y);ctx.lineTo(c.x,c.y-26*h*z);ctx.stroke();
+  ['#27ae60','#2ecc71','#1e8449'].forEach((col,i)=>ellipse(c.x+(i-1)*13*h*z,c.y-(38+i*7)*h*z,17*h*z,14*h*z,col));}
+ else if(t==='painting'){box(p.x+0.25,p.y+0.35,0.5,0.18,40,'#f7dc6f','#b7950b','#d4ac0d');}
+ else if(t==='sign'){ctx.fillStyle='#ff4d8d';ctx.font='bold '+17*z+'px system-ui';ctx.textAlign='center';ctx.shadowColor='#ff4d8d';ctx.shadowBlur=14*z;ctx.fillText('Bonjour!',c.x,c.y-40*z);ctx.shadowBlur=0;}
+ else if(t==='fountain'){ellipse(c.x,c.y,28*z,13*z,'#85c1e9');ellipse(c.x,c.y-4*z,20*z,9*z,'#aed6f1');
+  ctx.strokeStyle='rgba(255,255,255,.85)';ctx.lineWidth=2.5*z;for(let i=-1;i<=1;i++){ctx.beginPath();ctx.moveTo(c.x,c.y-8*z);ctx.quadraticCurveTo(c.x+i*18*z,c.y-42*z,c.x+i*24*z,c.y-6*z);ctx.stroke();}}
+ else box(p.x+0.15,p.y+0.15,0.7,0.7,34,'#d5b48a','#a97c50','#bf9464');
+ if(p.buildLeft>0){ctx.fillStyle='rgba(0,0,0,.45)';ctx.fillRect(c.x-26*z,c.y-72*z,52*z,8*z);ctx.fillStyle='#f1c40f';
+  const cat=C.CATALOG.find(x=>x.id===t);const total=cat?cat.build:1;ctx.fillRect(c.x-26*z,c.y-72*z,52*z*Math.max(0,1-p.buildLeft/total),8*z);
+  ctx.fillStyle='#fff';ctx.font='bold '+11*z+'px system-ui';ctx.textAlign='center';ctx.fillText('🔨',c.x,c.y-78*z);
+  ctx.strokeStyle='rgba(122,59,30,.8)';ctx.lineWidth=2.5*z;
+  [-30,30].forEach(dx=>{ctx.beginPath();ctx.moveTo(c.x+dx*z,c.y);ctx.lineTo(c.x+dx*z,c.y-64*z);ctx.stroke();});
+  ctx.beginPath();ctx.moveTo(c.x-30*z,c.y-64*z);ctx.lineTo(c.x+30*z,c.y-64*z);ctx.moveTo(c.x-30*z,c.y-32*z);ctx.lineTo(c.x+30*z,c.y-32*z);ctx.stroke();
+  if(S.settings.graphics!=='low')for(let i=0;i<4;i++){const ph=(R.time*0.9+i/4)%1;
+   ellipse(c.x+Math.sin(i*7+ph*5)*24*z,c.y-ph*26*z,(4+ph*7)*z,(3+ph*4)*z,'rgba(210,180,140,'+(0.35*(1-ph))+')');}}
+ if(R.selectedUid===p.uid){ctx.strokeStyle='#f1c40f';ctx.lineWidth=3;ctx.setLineDash([6,4]);ctx.beginPath();ctx.ellipse(c.x,c.y,34*z,16*z,0,0,7);ctx.stroke();ctx.setLineDash([]);}
+ // production countdown on machines
+ const job=R.jobs.find(j=>j.items.some(i=>i.equip===t&&i.state==='active'));
+ if(job){const it=job.items.find(i=>i.equip===t&&i.state==='active');const total=C.CONFIG.durations[it.product];
+  ctx.fillStyle='rgba(0,0,0,.5)';ctx.fillRect(c.x-24*z,c.y-84*z,48*z,7*z);ctx.fillStyle='#2ecc71';ctx.fillRect(c.x-24*z,c.y-84*z,48*z*(1-it.remaining/total),7*z);}}
+function draw(){ctx.setTransform(DPR,0,0,DPR,0,0);const sky=ctx.createLinearGradient(0,0,0,H);sky.addColorStop(0,'#aee3ff');sky.addColorStop(0.45,'#e8f7ff');sky.addColorStop(1,'#ffe9c9');
+ ctx.fillStyle=sky;ctx.fillRect(0,0,W,H);if(!S)return;const z=R.cam.z;
+ // sun + clouds
+ ellipse(W*0.86,H*0.1,34,34,'#ffd93d');ctx.fillStyle='rgba(255,255,255,.9)';
+ [[0.15,0.09],[0.45,0.06],[0.68,0.13]].forEach((cl,i)=>{const cx=((cl[0]*W+R.time*6*(i+1))%(W+180))-90;ellipse(cx,cl[1]*H,44,17,'rgba(255,255,255,.9)');ellipse(cx+30,cl[1]*H+4,34,14,'rgba(255,255,255,.9)');});
+ // ground, road, drive lane
+ for(let y=-2;y<13;y++)for(let x=-3;x<15;x++){const road=y>=9;tilePoly(x,y,road?'#4d4d55':((x+y)%2?'#79c25f':'#86cc68'));}
+ ctx.strokeStyle='#f7dc6f';ctx.lineWidth=3*z;ctx.setLineDash([16*z,12*z]);ctx.beginPath();const r1=iso(-3,10.5),r2=iso(15,10.5);ctx.moveTo(r1.x,r1.y);ctx.lineTo(r2.x,r2.y);ctx.stroke();ctx.setLineDash([]);
+ // café floor (cutaway interior)
+ const themes={cream:['#f3d9ae','#eac491'],mint:['#cdeac0','#b7dfa8'],rose:['#f6cfc9','#eeb8b0'],blue:['#c3d9f2','#aecdf0']};
+ const th=themes[S.settings.theme]||themes.cream;
+ for(let y=0;y<9;y++)for(let x=0;x<12;x++)tilePoly(x,y,(x+y)%2?th[0]:th[1],'rgba(122,59,30,.18)');
+ // back walls with windows + menu
+ const wallH=86*z;function wall(x1,y1,x2,y2,col){const a=iso(x1,y1),b=iso(x2,y2);ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.lineTo(b.x,b.y-wallH);ctx.lineTo(a.x,a.y-wallH);ctx.closePath();ctx.fillStyle=col;ctx.fill();}
+ wall(0,0,12,0,'#f7e3c3');wall(0,0,0,9,'#efd3ab');
+ ctx.strokeStyle='#a9713f';ctx.lineWidth=4*z;const wa=iso(0,0),wb=iso(12,0);ctx.beginPath();ctx.moveTo(wa.x,wa.y-wallH);ctx.lineTo(wb.x,wb.y-wallH);ctx.stroke();
+ for(let i=0;i<4;i++){const p=iso(1.2+i*2.7,0);ctx.fillStyle='#bfe6ff';ctx.beginPath();ctx.roundRect(p.x-24*z,p.y-wallH+16*z,48*z,42*z,8*z);ctx.fill();ctx.strokeStyle='#a9713f';ctx.lineWidth=3*z;ctx.stroke();}
+ const sign=iso(6,0);ctx.fillStyle='#7a3b1e';ctx.beginPath();ctx.roundRect(sign.x-110*z,sign.y-wallH-34*z,220*z,30*z,14*z);ctx.fill();
+ ctx.fillStyle='#ffe9c9';ctx.font='bold '+17*z+'px system-ui';ctx.textAlign='center';ctx.fillText('☕ '+(S.settings.restaurantName||'Bonjour Empire'),sign.x,sign.y-wallH-14*z);
+ const menu=iso(10.4,0);ctx.fillStyle='#2b1a12';ctx.beginPath();ctx.roundRect(menu.x-42*z,menu.y-wallH+12*z,84*z,54*z,6*z);ctx.fill();
+ ctx.fillStyle='#ffe9c9';ctx.font='bold '+10*z+'px system-ui';ctx.fillText('MENU',menu.x,menu.y-wallH+28*z);
+ ctx.font=9*z+'px system-ui';C.unlockedProducts(S).forEach((p,i)=>ctx.fillText((fr()?p.fr:p.en)+' '+(p.price/100),menu.x,menu.y-wallH+(42+i*11)*z));
+ // entrance mat + path
+ tilePoly(10,7,'#c0392b');tilePoly(11,7,'#c0392b');
+ // sorted drawables
+ const drawables=[];
+ S.placed.forEach(p=>drawables.push({d:p.x+p.y,fn:()=>drawObject(p)}));
+ R.customers.forEach(c=>drawables.push({d:c.x+c.y+0.5,fn:()=>drawPerson(c)}));
+ C.activeStaff(S).forEach((e,i)=>{const dirtyUid=Object.keys(R.dirty)[0];const dirtyObj=dirtyUid?S.placed.find(x=>x.uid===dirtyUid):null;
+  const spots={assistant:[5.6,1.4],barista:[2.6,1.8],kitchen:[1.4,2.6],cleaner:dirtyObj?[dirtyObj.x+0.6,dirtyObj.y+0.9]:[8.5,6.5]};
+  const s=spots[e.role]||[4,1.5];const ghost={x:s[0]+Math.sin(R.time*0.6+i)*0.25,y:s[1]+Math.cos(R.time*0.5+i)*0.15,skin:SKIN[i%SKIN.length],shirt:'#7a3b1e',hair:'#2b1a12',bob:i*2,moving:false,state:'staff',apron:true,hairStyle:i%4,pants:'#2b1a12'};
+  drawables.push({d:ghost.x+ghost.y+0.5,fn:()=>{drawPerson(ghost);const p=iso(ghost.x,ghost.y);ctx.fillStyle='#fff';ctx.font='bold '+10*z+'px system-ui';ctx.textAlign='center';ctx.fillText(e.name,p.x,p.y-72*z);}});});
+ R.cars.forEach(c=>drawables.push({d:c.x+c.y+2,fn:()=>drawCar(c)}));
+ if(R.van>0){const vx=12-R.van*1.4;drawables.push({d:20,fn:()=>drawCar({x:vx,y:9.6,color:'#ecf0f1',state:'van'})});}
+ drawables.sort((a,b)=>a.d-b.d).forEach(o=>o.fn());
+ // low-stock warning
+ const low=Object.keys(C.INGREDIENTS).filter(k=>(S.inventory[k]||0)>0&&C.available(S,k)<=2||(k==='coffee'&&C.available(S,k)<=1));
+ if(low.length&&R.started){ctx.fillStyle='rgba(192,57,43,.92)';ctx.beginPath();ctx.roundRect(W/2-130,H-118,260,34,17);ctx.fill();
+  ctx.fillStyle='#fff';ctx.font='bold 14px system-ui';ctx.textAlign='center';ctx.fillText('⚠ '+L('Low stock: ','Stock faible : ')+low.map(k=>fr()?C.INGREDIENTS[k].fr:C.INGREDIENTS[k].en).join(', '),W/2,H-96);}
+ R.floats.forEach(f=>{const p=iso(f.x,f.y);ctx.fillStyle='#b8860b';ctx.font='bold '+20*z+'px system-ui';ctx.textAlign='center';ctx.fillText('🪙 '+f.text,p.x,p.y-90*z-f.t*26);});
+ if(R.placing||R.moving){ctx.fillStyle='rgba(43,26,18,.9)';ctx.beginPath();ctx.roundRect(W/2-170,108,340,38,19);ctx.fill();
+  ctx.fillStyle='#ffe9c9';ctx.font='bold 15px system-ui';ctx.textAlign='center';
+  ctx.fillText(L('Tap a tile to place • tap ✕ in Build to cancel','Touchez une case pour placer'),W/2,132);}
+ drawEnhancements();}
+function drawEnhancements(){const z=R.cam.z,gfx=S.settings.graphics;
+ // wood-plank + kitchen-tile floor detail
+ if(gfx!=='low'){ctx.strokeStyle='rgba(122,59,30,.16)';ctx.lineWidth=1.4*z;
+  for(let y=0;y<9;y++)for(let x=0;x<12;x++){const a=iso(x,y+0.5),b=iso(x+1,y+0.5);
+   ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();}
+  for(let y=0;y<3;y++)for(let x=0;x<7;x++)tilePoly(x,y,'rgba(255,255,255,.04)','rgba(41,128,185,.22)');}
+ // wainscot + window outdoor view + awning
+ const wallH=86*z;
+ for(let i=0;i<4;i++){const p=iso(1.2+i*2.7,0);
+  ellipse(p.x-12*z,p.y-wallH+52*z,13*z,10*z,'#58b368');ellipse(p.x+14*z,p.y-wallH+55*z,11*z,8*z,'#79c25f');
+  ellipse(p.x+16*z,p.y-wallH+26*z,6*z,6*z,'#ffd93d');}
+ ctx.fillStyle='#8d5a2b';const w1=iso(0,0),w2=iso(12,0);
+ ctx.beginPath();ctx.moveTo(w1.x,w1.y-26*z);ctx.lineTo(w2.x,w2.y-26*z);ctx.lineTo(w2.x,w2.y);ctx.lineTo(w1.x,w1.y);ctx.closePath();
+ ctx.fillStyle='rgba(141,90,43,.35)';ctx.fill();
+ const sign=iso(6,0);
+ for(let i=0;i<10;i++){ctx.fillStyle=i%2?'#c0392b':'#fff7ec';
+  ctx.beginPath();ctx.moveTo(sign.x-110*z+i*22*z,sign.y-wallH+14*z);ctx.lineTo(sign.x-88*z+i*22*z,sign.y-wallH+14*z);
+  ctx.lineTo(sign.x-82*z+i*22*z,sign.y-wallH+32*z);ctx.lineTo(sign.x-104*z+i*22*z,sign.y-wallH+32*z);ctx.closePath();ctx.fill();}
+ // pendant lights with glow
+ if(gfx!=='low')for(let i=0;i<4;i++){const p=iso(2+i*2.6,2.2);
+  ctx.strokeStyle='rgba(43,26,18,.7)';ctx.lineWidth=2*z;ctx.beginPath();ctx.moveTo(p.x,p.y-118*z);ctx.lineTo(p.x,p.y-84*z);ctx.stroke();
+  const grad=ctx.createRadialGradient(p.x,p.y-78*z,2,p.x,p.y-78*z,46*z);
+  grad.addColorStop(0,'rgba(255,214,120,.32)');grad.addColorStop(1,'rgba(255,214,120,0)');
+  ctx.fillStyle=grad;ctx.beginPath();ctx.arc(p.x,p.y-78*z,38*z,0,7);ctx.fill();
+  ctx.fillStyle='#7a3b1e';ctx.beginPath();ctx.moveTo(p.x-13*z,p.y-78*z);ctx.lineTo(p.x+13*z,p.y-78*z);ctx.lineTo(p.x+6*z,p.y-92*z);ctx.lineTo(p.x-6*z,p.y-92*z);ctx.closePath();ctx.fill();
+  ellipse(p.x,p.y-76*z,5*z,4*z,'#ffe9a8');}
+ // pastry case + shelves with cups/jars near counter
+ const pc=iso(3.4,2.6);box(3.05,2.35,0.7,0.5,26,'rgba(190,230,255,.75)','#8d5a2b','#a9713f');
+ ['#f39c12','#e67e22','#d68910'].forEach((col,i)=>ellipse(pc.x-14*z+i*14*z,pc.y-30*z,7*z,4.5*z,col));
+ const sh=iso(0.6,1.2);ctx.fillStyle='#8d5a2b';ctx.fillRect(sh.x-34*z,sh.y-66*z,68*z,5*z);ctx.fillRect(sh.x-34*z,sh.y-44*z,68*z,5*z);
+ ['#e74c3c','#3498db','#f1c40f','#2ecc71','#9b59b6'].forEach((col,i)=>{
+  ctx.fillStyle=col;ctx.fillRect(sh.x-30*z+i*13*z,sh.y-78*z,9*z,12*z);
+  ctx.fillStyle='#fff7ec';ctx.fillRect(sh.x-30*z+i*13*z,sh.y-56*z,9*z,12*z);});
+ // landscaping: sidewalk, flower beds, foreground trees
+ for(let x=-2;x<14;x++)tilePoly(x,8,'rgba(220,220,215,.55)','rgba(0,0,0,.08)');
+ const flowerCols=['#ec407a','#f1c40f','#e74c3c','#ab47bc','#ffffff'];
+ for(let i=0;i<(gfx==='high'?26:gfx==='medium'?14:0);i++){const fx=-1+((i*37)%14),fy=8.15+((i*13)%3)*0.22;
+  const fp=iso(fx,fy);ellipse(fp.x,fp.y,3.2*z,3.2*z,flowerCols[i%5]);ellipse(fp.x,fp.y,1.3*z,1.3*z,'#fff7ec');}
+ [[-1.6,6.5],[12.8,5.5],[-1.8,2.5]].forEach((t,i)=>{const tp=iso(t[0],t[1]);
+  ellipse(tp.x,tp.y+3,26*z,8*z,'rgba(0,0,0,.2)');
+  ctx.strokeStyle='#6b4423';ctx.lineWidth=7*z;ctx.beginPath();ctx.moveTo(tp.x,tp.y);ctx.lineTo(tp.x,tp.y-44*z);ctx.stroke();
+  ['#1e8449','#27ae60','#2ecc71'].forEach((col,j)=>ellipse(tp.x+(j-1)*20*z,tp.y-(58+j*12)*z,26*z,20*z,col));});
+ // hearts + construction sparkles
+ R.hearts.forEach(h=>{const p=iso(h.x,h.y);ctx.font=(18*z)+'px system-ui';ctx.textAlign='center';
+  ctx.globalAlpha=Math.max(0,1-h.t/1.8);ctx.fillText('♥',p.x+14*z,p.y-84*z-h.t*22*z);ctx.globalAlpha=1;});
+ R.sparks.forEach(h=>{const p=iso(h.x,h.y);ctx.fillStyle='#ffd93d';
+  for(let i=0;i<10;i++){const a=i/10*Math.PI*2+h.t*3,r=(10+h.t*34)*z;
+   ellipse(p.x+Math.cos(a)*r,p.y-40*z+Math.sin(a)*r*0.6,3*z,3*z,'#ffd93d');}});
+ // placement ghost
+ if((R.placing||R.moving)&&R.hoverTile){const hx=R.hoverTile.x,hy=R.hoverTile.y;
+  const type=R.placing?R.placing.type:(S.placed.find(x=>x.uid===R.moving)||{}).type;
+  const ok=type&&C.placementValid(S,type,hx,hy,R.moving||undefined).ok;
+  tilePoly(hx,hy,ok?'rgba(46,204,113,.55)':'rgba(231,76,60,.55)',ok?'#27ae60':'#e74c3c');
+  const gp=iso(hx+0.5,hy+0.5);ctx.font='bold '+(18*z)+'px system-ui';ctx.textAlign='center';
+  ctx.fillStyle='#fff';ctx.fillText(ok?'✓':'✕',gp.x,gp.y-8*z);}
+ // event banner
+ if(R.started&&S.event&&S.event.id!=='none'){ctx.fillStyle='rgba(43,26,18,.88)';
+  ctx.beginPath();ctx.roundRect(W/2-170,H-172,340,32,16);ctx.fill();ctx.fillStyle='#ffe9c9';
+  ctx.font='bold 14px system-ui';ctx.textAlign='center';ctx.fillText('🎉 '+(fr()?S.event.fr:S.event.en),W/2,H-151);}}
+/* ---------- conversation + POS ---------- */
+function posHTML(cart){const prods=C.unlockedProducts(S);
+ return '<h3>🧾 POS — '+L('tap products to build the order yourself','touchez les produits pour créer la commande')+'</h3>'+
+ '<div class="row"><label>'+L('Size','Taille')+' <select id="posSize"><option value="S">S</option><option value="M" selected>M</option><option value="L">L</option></select></label>'+
+ '<label>'+L('Milk','Lait')+' <select id="posMilk"><option value="none">'+L('No milk','Sans lait')+'</option><option value="regular">'+L('Milk','Lait')+'</option><option value="oat">'+L('Oat milk','Lait d’avoine')+'</option></select></label>'+
+ '<label>'+L('Sugar','Sucre')+' <select id="posSugar"><option>0</option><option>1</option><option>2</option><option>3</option></select></label></div>'+
+ '<div class="posGrid">'+prods.map(p=>'<button data-addprod="'+p.id+'">'+(fr()?p.fr:p.en)+'<small>'+money(p.price)+'</small></button>').join('')+'</div>'+
+ '<div id="cartView">'+cartHTML(cart)+'</div>';}
+function cartHTML(cart){if(!cart.length)return '<p class="sub">'+L('Order is empty.','Commande vide.')+'</p>';
+ return '<table>'+cart.map((l,i)=>'<tr><td>'+esc(C.describeLine(l,S.settings.lang))+'</td><td>'+money(C.linePrice(l))+'</td><td><button data-delcart="'+i+'">✕</button></td></tr>').join('')+
+ '</table><p><b>Total: '+money(C.orderTotal(cart))+'</b></p>';}
+function bindPOS(cart,onConfirm){document.querySelectorAll('[data-addprod]').forEach(b=>b.onclick=()=>{const p=C.PRODUCTS[b.dataset.addprod];
+  const line={product:p.id,qty:1,size:$('posSize').value,milk:p.drink?$('posMilk').value:'none',sugar:p.drink?+$('posSugar').value:0};
+  const ex=cart.find(x=>C.linesMatch([x],[Object.assign({},line,{qty:x.qty})]));if(ex)ex.qty++;else cart.push(line);
+  $('cartView').innerHTML=cartHTML(cart);bindCartDel(cart);});
+ bindCartDel(cart);const cb=$('confirmOrder');if(cb)cb.onclick=()=>onConfirm(cart);}
+function bindCartDel(cart){document.querySelectorAll('[data-delcart]').forEach(b=>b.onclick=()=>{cart.splice(+b.dataset.delcart,1);$('cartView').innerHTML=cartHTML(cart);bindCartDel(cart);});}
+function moneyWords(cents,lang){return (cents/100).toFixed(2).replace('.',lang==='fr'?',':'.');}
+function servePhraseFor(lines,lang){const total=C.orderTotal(lines);
+ return lang==='fr'?('Voici votre commande. Ça fera '+moneyWords(total,lang)+' dollars, merci beaucoup !')
+   :('Here is your order. That will be '+moneyWords(total,lang)+' dollars, thank you very much!');}
+function validateServeAndPrice(heard,lang,lines){
+ const sv=C.validateSpeech('serve',heard,lang);
+ const pr=C.validateSpeech('price',heard,lang,{amountCents:C.orderTotal(lines)});
+ const score=(sv.score+pr.score)/2;
+ return {step:'serve',score,ok:score>=0.8,found:sv.found.concat(pr.found),
+   missing:sv.missing.concat(pr.missing),heard,assessed:true};}
+function openCustomer(c){R.openCustomerId=c.id;const lang=S.settings.customerLang;const cart=[];
+ c.speech=c.speech||{};
+ const job=R.jobs.find(j=>j.customerId===c.id);
+ if(job&&job.ready){const phrase=servePhraseFor(c.expectedOrder||job.lines,lang);
+  sheet(c.name,'<div class="speech">✓ '+L('Order ready: ','Commande prête : ')+esc(C.orderText(job.lines,lang))+'</div>'+
+  '<p class="sub">'+L('You hand it over yourself, say the price out loud, and take payment. Full coins only if the order is exactly as expected — any cut will be explained.',
+   'Vous servez vous-même, dites le prix à voix haute et encaissez. Pièces complètes seulement si la commande est exactement comme prévu.')+'</p>'+
+  speakingHTML('serve',phrase,lang,L('Speak to serve & charge','Parlez pour servir et encaisser')));
+  bindSpeaking('serve',{step:'serve',lang,target:phrase,
+   validate:heard=>validateServeAndPrice(heard,lang,c.expectedOrder||job.lines),
+   onDone:result=>{c.speech.serve=result;c.servedPhraseOwner=result.score>=0.4;
+     const bd=serveJob(job,true);showPayment(c,bd);}});return;}
+ if(c.state==='waitFood'){sheet(c.name,'<div class="speech">◷ '+L('Preparing: ','En préparation : ')+esc(C.orderText(c.deliveredLines||c.order,lang))+'</div><p class="sub">'+L('Tap again when the green ✓ appears.','Touchez quand le ✓ vert apparaît.')+'</p>');return;}
+ if(c.scenario==='change'&&!c.changed){c.changed=true;const alt=C.generateOrder(S,S.settings.difficulty);if(alt.length)c.order=alt;}
+ const greetLine=C.conversationText(c,lang);
+ const scenLine=C.scenarioText(c,lang);
+ const vocabHint=S.settings.hints?('<p class="sub">💡 '+c.order.map(l=>{const p=C.PRODUCTS[l.product];return p.en+' = '+p.fr;}).join(' • ')+'</p>'):'';
+ const greetTarget=lang==='fr'?'Bonjour, bienvenue ! Comment puis-je vous aider ?':'Hello, welcome! How can I help you?';
+ sheet((c.channel==='drive'?'🚗 ':'')+c.name+' '+(c.personality?c.personality.emoji+' '+(lang==='fr'?c.personality.fr:c.personality.en):'')+(c.group?' 👨‍👩‍👧 '+L('group order','commande de groupe'):''),
+  '<p class="sub">'+L('1) SPEAK your greeting (microphone only). 2) Listen to the customer. 3) Enter the order in the POS yourself. 4) SPEAK the confirmation. Patience is protected while you talk.',
+   '1) DITES votre salutation (micro seulement). 2) Écoutez le client. 3) Entrez la commande vous-même. 4) DITES la confirmation.')+'</p>'+
+  speakingHTML('greet',greetTarget,lang,L('Speak your greeting','Dites votre salutation'))+
+  '<div id="custSpeech" class="hidden"><h3>👂 '+L('Listen to the customer','Écoutez le client')+'</h3>'+
+  '<div class="speech" id="speechText">'+(S.settings.subtitles?esc(greetLine):'🔊 …')+'</div>'+
+  (scenLine?'<div class="speech">'+esc(scenLine)+'</div><div id="scenBox"></div>':'')+
+  '<div class="row"><button id="replayBtn">🔊 '+L('Replay','Réécouter')+'</button><button id="slowBtn">🐢 '+L('Slow','Lentement')+'</button>'+
+  '<button id="subBtn">'+L('Show/Hide subtitles','Sous-titres')+'</button></div>'+vocabHint+posHTML(cart)+
+  '<div class="row"><button class="primary" id="confirmOrder">✓ '+L('Send POS order','Envoyer la commande')+'</button>'+
+  '<button id="cancelOrder">'+L('Apologize / cancel','S’excuser / annuler')+'</button></div><p id="posFeedback"></p></div>');
+ bindSpeaking('greet',{step:'greet',lang,target:greetTarget,onDone:result=>{
+   c.speech.greet=result;c.greetedOwner=result.score>=0.4;ensureStats();
+   if(!c.countedConversation){c.countedConversation=true;S.dayStats.conversations=(S.dayStats.conversations||0)+1;}
+   $('greetBox').classList.add('hidden');
+   $('custSpeech').classList.remove('hidden');speak(greetLine,lang);S.langStats.listening++;
+   c.order.forEach(l=>{const w=C.PRODUCTS[l.product].fr;S.vocab[w]=(S.vocab[w]||0)+1;});
+   bindScenario(c,lang);save();}});
+ $('replayBtn').onclick=()=>speak(greetLine,lang);$('slowBtn').onclick=()=>speak(greetLine,lang,true);
+ $('subBtn').onclick=()=>{const el=$('speechText');el.textContent=el.textContent.startsWith('🔊')?greetLine:'🔊 …';};
+ $('cancelOrder').onclick=()=>{const fb=$('posFeedback');
+  const target=lang==='fr'?'Je suis désolé, je ne peux pas faire cette commande. Merci de votre patience !'
+    :'I am sorry, I cannot make this order. Thank you for your patience!';
+  fb.innerHTML=speakingHTML('apol',target,lang,L('Speak your apology','Dites vos excuses'));
+  bindSpeaking('apol',{step:'apology',lang,target,onDone:result=>{c.speech.apology=result;
+    ensureStats();S.dayStats.cancelled++;abandon(c);closeSheet();}});};
+ bindPOS(cart,entered=>confirmCustomerOrder(c,entered));}
+function proceedToProduction(c,entered){
+ const lang=S.settings.customerLang;const fb=$('posFeedback');
+ if(!C.reserve(S,entered)){const need=C.neededForOrder(entered);const missing=Object.keys(need).filter(k=>C.available(S,k)<need[k]);
+  fb.innerHTML='<span class="warn">⚠ '+L('Out of stock: ','Rupture de stock : ')+missing.map(k=>fr()?C.INGREDIENTS[k].fr:C.INGREDIENTS[k].en).join(', ')+
+   '</span><div class="row"><button id="substituteBtn">'+L('Apologize & offer a substitute','S’excuser et proposer un substitut')+'</button>'+
+   '<button id="suppliesBtn">'+L('Order supplies','Commander des produits')+'</button></div>';
+  $('suppliesBtn').onclick=()=>{closeSheet();openSupplier();};
+  $('substituteBtn').onclick=()=>{const sub=C.substituteFor(S,c.order);
+   if(sub&&C.canReserve(S,sub)){
+     const target=lang==='fr'?('Je suis désolé, nous n’avons plus cela. Je vous propose '+C.orderText(sub,'fr')+', merci !')
+       :('I am sorry, we are out of that. I can offer '+C.orderText(sub,'en')+' instead, thank you!');
+     fb.innerHTML=speakingHTML('sub',target,lang,L('Speak apology + substitute','Dites excuses + substitut'));
+     bindSpeaking('sub',{step:'apology',lang,target,onDone:result=>{
+       if(!C.reserve(S,sub))return;
+       c.speech.confirm=result;c.confirmedOwner=true;c.scenarioBonus=true;
+       c.expectedOrder=sub;c.deliveredLines=sub;c.state='waitFood';startProduction(c,sub);
+       toast('✓ '+L('Substitute accepted: ','Substitut accepté : ')+C.orderText(sub,lang));closeSheet();save();hud();}});
+   }else{closeSheet();openSupplier();toast(L('Order supplies, then serve the next customer.','Commandez des produits, puis servez le client suivant.'));}};
+  sfx('error');save();return;}
+ const phrase=lang==='fr'?('Très bien, je répète : '+C.orderText(entered,'fr')+'. Un instant, s’il vous plaît !')
+   :('Great, let me repeat: '+C.orderText(entered,'en')+'. One moment please!');
+ fb.innerHTML='<span class="good">✓ '+L('POS sent. Now SPEAK the confirmation out loud (microphone only):',
+   'Caisse envoyée. DITES maintenant la confirmation à voix haute (micro seulement) :')+'</span>'+
+  speakingHTML('confirm',phrase,lang,L('Speak the confirmation','Dites la confirmation'));
+ bindSpeaking('confirm',{step:'confirm',lang,target:phrase,ctx:{lines:entered},
+  onDone:result=>{c.speech.confirm=result;c.confirmedOwner=result.score>=0.4;
+   c.deliveredLines=JSON.parse(JSON.stringify(entered));
+   c.state='waitFood';startProduction(c,entered);
+   toast('🧾 '+L('Order in production — you serve it when ready','Commande en production'));sfx('ready');closeSheet();save();hud();}});}
+function confirmCustomerOrder(c,entered){ensureStats();S.dayStats.orders++;const fb=$('posFeedback');
+ if(!entered.length){fb.innerHTML='<span class="warn">'+L('POS is empty.','La caisse est vide.')+'</span>';return;}
+ if(!C.linesMatch(c.order,entered)){
+  c.attempts++;S.langStats.attempts++;
+  S.mistakes.push({type:'order',want:C.orderText(c.order,'fr'),got:C.orderText(entered,'en'),day:S.day});
+  fb.innerHTML='<span class="warn">✗ '+L('This does NOT match what the customer asked for. Fix it for full coins — or send it anyway and coins will be cut with an explanation at payment.',
+   'Cela ne correspond PAS à la demande du client. Corrigez pour les pièces complètes — ou envoyez quand même et des pièces seront retirées avec explication.')+'</span>'+
+   '<div class="row"><button class="primary" id="fixOrderBtn">'+L('Fix my POS order','Corriger ma commande')+'</button>'+
+   '<button class="danger" id="sendAnywayBtn">'+L('Send anyway (coins will be cut)','Envoyer quand même (pièces retirées)')+'</button></div>';
+  $('fixOrderBtn').onclick=()=>{fb.innerHTML='<span class="sub">'+L('Listen again (🔊 Replay) and check product, quantity, size, milk and sugar.',
+    'Réécoutez et vérifiez produit, quantité, taille, lait et sucre.')+'</span>';};
+  $('sendAnywayBtn').onclick=()=>{c.firstTry=false;proceedToProduction(c,entered);};
+  sfx('error');save();return;}
+ S.langStats.correct++;c.firstTry=c.attempts===0;
+ if(c.attempts>0){ensureStats();S.dayStats.mistakesCorrected=(S.dayStats.mistakesCorrected||0)+1;}
+ proceedToProduction(c,entered);}
+function bindScenario(c,lang){const box=$('scenBox');if(!box)return;const sc=c.scenario;
+ const done=(msg,bonus)=>{box.innerHTML='<span class="good">✓ '+esc(msg)+'</span>';if(bonus)c.scenarioBonus=true;save();};
+ if(sc==='recommend'){
+  box.innerHTML='<p class="sub">'+L('Choose what to recommend, then SPEAK the recommendation:','Choisissez, puis DITES la recommandation :')+'</p><div class="row">'+
+   C.unlockedProducts(S).map(p=>'<button data-rec="'+p.id+'">'+(lang==='fr'?p.fr:p.en)+'</button>').join('')+'</div><div id="recSpeak"></div>';
+  box.querySelectorAll('[data-rec]').forEach(b=>b.onclick=()=>{
+   const p=C.PRODUCTS[b.dataset.rec];
+   const target=lang==='fr'?('Je vous recommande '+(p.id==='coffee'?'le café':p.id==='tea'?'le thé':p.fr)+'.')
+     :('I recommend the '+p.en.toLowerCase()+'.');
+   $('recSpeak').innerHTML=speakingHTML('rec',target,lang,L('Speak your recommendation','Dites votre recommandation'));
+   bindSpeaking('rec',{step:'recommend',lang,target,ctx:{product:p.id},onDone:result=>{
+     c.speech.recommend=result;
+     if(p.id===c.preference)done(lang==='fr'?'Parfait, exactement ce que je voulais !':'Perfect, exactly what I wanted!',true);
+     else done(lang==='fr'?'Merci pour la suggestion !':'Thanks for the suggestion!',false);}});});}
+ else if(sc==='allergy'||sc==='vegetarian'){const info=C.allergyInfo(c.order);
+  const target=lang==='fr'
+   ?('Vérifions les ingrédients : lait '+(info.milk?'oui':'non')+', fromage '+(info.cheese?'oui':'non')+', végétarien oui.')
+   :('Let me check the ingredients: milk '+(info.milk?'yes':'no')+', cheese '+(info.cheese?'yes':'no')+', vegetarian yes.');
+  box.innerHTML=speakingHTML('alg',target,lang,L('Speak the honest ingredient answer','Dites la réponse honnête'));
+  bindSpeaking('alg',{step:'allergy',lang,target,onDone:result=>{c.speech.allergy=result;
+    done(lang==='fr'?'Merci, c’est clair !':'Thank you, that is clear!',true);}});}
+ else if(sc==='price'){const total=C.orderTotal(c.order);
+  const target=lang==='fr'?('Ça fera '+moneyWords(total,lang)+' dollars, s’il vous plaît.')
+    :('That will be '+moneyWords(total,lang)+' dollars, please.');
+  box.innerHTML=speakingHTML('prc',target,lang,L('Speak the price','Dites le prix'));
+  bindSpeaking('prc',{step:'price',lang,target,ctx:{amountCents:total},onDone:result=>{
+    c.speech.price=result;done(lang==='fr'?'Merci !':'Thank you!',result.score>=0.8);}});}
+ else if(sc==='complaint'){
+  const target=lang==='fr'?'Je suis désolé pour la dernière fois. Aujourd’hui, ce sera frais et chaud, merci de votre patience !'
+    :'I am sorry about last time. Today it will be fresh and hot, thank you for your patience!';
+  box.innerHTML=speakingHTML('cmp',target,lang,L('Speak your apology','Dites vos excuses'))+
+   '<div class="row"><button id="ignoreComplaint" class="secondaryBtn">'+L('Ignore complaint (coins will be cut)','Ignorer la plainte (pièces retirées)')+'</button></div>';
+  bindSpeaking('cmp',{step:'apology',lang,target,onDone:result=>{c.speech.apology=result;
+    c.complaintUnresolved=false;c.patience=Math.min(c.maxPatience,c.patience+240);
+    done(lang==='fr'?'Merci, j’apprécie.':'Thank you, I appreciate that.',true);}});
+  $('ignoreComplaint').onclick=()=>{c.complaintUnresolved=true;c.patience=Math.max(30,c.patience-180);
+    box.innerHTML='<span class="warn">😠 '+L('Complaint ignored — coins will be cut at payment.','Plainte ignorée — pièces retirées au paiement.')+'</span>';save();};}
+ else if(sc==='change'){box.innerHTML='<span class="sub">'+L('Their order changed — listen to the new order above.','La commande a changé — écoutez la nouvelle commande.')+'</span>';}}
+function openQuests(){const xpNext=Math.pow(S.level,2)*120;
+ sheet('🏆 '+L('Goals & Progression','Objectifs et progression'),
+ '<p><b>'+L('Café Level','Niveau du café')+' '+S.level+'</b> • XP '+S.xp+' / '+xpNext+' • ★ '+S.reputation.toFixed(1)+
+ ' • '+L('Regulars','Habitués')+' '+S.regulars.length+'</p>'+
+ '<div class="bar"><i style="width:'+Math.min(100,100*S.xp/xpNext)+'%"></i></div>'+
+ C.QUESTS.map(q=>{const pr=Math.min(q.target,C.questProgress(S,q));const claimed=S.goalsClaimed.includes(q.id);
+  return '<div class="card" style="margin:8px 0"><h3>'+(claimed?'✅ ':'')+(fr()?q.fr:q.en)+'</h3><p>'+pr.toLocaleString()+' / '+q.target.toLocaleString()+
+  ' • '+L('Reward','Récompense')+' '+money(q.reward)+'</p><div class="bar"><i style="width:'+(100*pr/q.target)+'%"></i></div></div>';}).join('')+
+ '<p class="sub">'+L('Unlocks: tea/sandwich/bakery by equipment, drive-through & online in Build → Infrastructure. Nothing resets between days.', 
+  'Déblocages : thé/sandwich/boulangerie par équipement, service au volant et en ligne dans Construire. Rien ne se réinitialise.')+'</p>');}
+/* ---------- panels ---------- */
+function openBuild(cat){cat=cat||'kitchen';const cats=[['kitchen',L('Kitchen','Cuisine')],['seating',L('Seating','Places')],['infra',L('Infrastructure','Infrastructure')],['decor',L('Decor','Décor')]];
+ sheet('🔨 '+L('Build & Customize','Construire'),
+ '<p class="sub">'+money(S.coins)+' • '+L('Appeal','Attrait')+' '+C.appeal(S)+' • '+L('Seats','Places')+' '+C.seats(S)+
+ (R.placing?' • <b>'+L('Placing: tap a tile in the café','Placement : touchez une case')+'</b> <button id="cancelPlace">✕</button>':'')+'</p>'+
+ '<div class="tabs">'+cats.map(c=>'<button data-cat="'+c[0]+'" class="'+(c[0]===cat?'on':'')+'">'+c[1]+'</button>').join('')+'</div>'+
+ '<div class="grid">'+C.CATALOG.filter(i=>i.cat===cat).map(i=>'<div class="card"><h3>'+(fr()?i.fr:i.en)+'</h3><p>'+money(i.cost)+' • '+L('Appeal','Attrait')+' +'+i.appeal+
+  (i.seats?' • '+i.seats+' '+L('seats','places'):'')+(i.build?' • 🔨 '+Math.round(i.build/4)+'s':'')+'</p>'+
+  '<button data-buy="'+i.id+'" '+(S.coins<i.cost?'disabled':'')+'>'+L('Buy & place','Acheter et placer')+'</button></div>').join('')+'</div>'+
+ (S.stored.length?'<h3>'+L('In storage','En réserve')+'</h3><div class="row">'+S.stored.map((t,i)=>'<button data-placeStored="'+i+'">'+t+'</button>').join('')+'</div>':'')+
+ '<h3>'+L('Restaurant','Restaurant')+'</h3><div class="row"><input id="restName" value="'+esc(S.settings.restaurantName)+'"><button id="saveName">'+L('Rename','Renommer')+'</button>'+
+ '<select id="themeSel">'+['cream','mint','rose','blue'].map(t=>'<option '+(S.settings.theme===t?'selected':'')+'>'+t+'</option>').join('')+'</select></div>'+
+ '<p class="sub">'+L('Tap any placed object in the café to move, rotate, store or sell it. The middle path must stay clear.',
+  'Touchez un objet placé pour le déplacer, tourner, ranger ou vendre. Le passage central doit rester libre.')+'</p>');
+ document.querySelectorAll('[data-cat]').forEach(b=>b.onclick=()=>openBuild(b.dataset.cat));
+ document.querySelectorAll('[data-buy]').forEach(b=>b.onclick=()=>{const item=C.CATALOG.find(i=>i.id===b.dataset.buy);
+  if(S.coins<item.cost)return;R.placing={type:item.id,cost:item.cost};closeSheet();toast(L('Tap a tile to place ','Touchez une case : ')+(fr()?item.fr:item.en));});
+ document.querySelectorAll('[data-placeStored]').forEach(b=>b.onclick=()=>{R.placing={type:S.stored[+b.dataset.placeStored],cost:0,storedIndex:+b.dataset.placeStored};closeSheet();toast(L('Tap a tile to place it','Touchez une case'));});
+ const cp=$('cancelPlace');if(cp)cp.onclick=()=>{R.placing=null;openBuild(cat);};
+ $('saveName').onclick=()=>{S.settings.restaurantName=$('restName').value||'Bonjour Empire';S.settings.theme=$('themeSel').value;save();toast('✓');};}
+function openObject(p){R.selectedUid=p.uid;const cat=C.CATALOG.find(i=>i.id===p.type);
+ sheet((cat?(fr()?cat.fr:cat.en):p.type),'<p class="sub">'+L('Position','Position')+' '+p.x+', '+p.y+(p.buildLeft>0?' • 🔨 '+Math.ceil(p.buildLeft/4)+'s':'')+'</p>'+
+ '<div class="row"><button id="objMove">'+L('Move','Déplacer')+'</button><button id="objRotate">'+L('Rotate','Tourner')+'</button>'+
+ (p.type!=='counter'?'<button id="objStore">'+L('Store','Ranger')+'</button><button id="objSell">'+L('Sell','Vendre')+' '+money(Math.floor((cat?cat.cost:0)*0.5))+'</button>':'')+'</div>');
+ $('objMove').onclick=()=>{R.moving=p.uid;closeSheet();toast(L('Tap the new tile','Touchez la nouvelle case'));};
+ $('objRotate').onclick=()=>{p.rot=((p.rot||0)+1)%4;save();toast('↻');};
+ const st=$('objStore');if(st)st.onclick=()=>{S.placed=S.placed.filter(x=>x!==p);S.stored.push(p.type);R.selectedUid=null;save();closeSheet();};
+ const se=$('objSell');if(se)se.onclick=()=>{if(p.type==='coffee_machine'&&S.placed.filter(x=>x.type==='coffee_machine').length<=1){toast('✗ '+L('You need at least one coffee machine','Il faut au moins une machine à café'));return;}S.placed=S.placed.filter(x=>x!==p);C.tx(S,'sale-item',Math.floor((cat?cat.cost:0)*0.5),'Sold '+p.type);R.selectedUid=null;save();closeSheet();hud();};}
+function openInventory(){sheet('📦 '+L('Inventory','Inventaire'),
+ '<table><tr><th>'+L('Item','Produit')+'</th><th>'+L('Stock','Stock')+'</th><th>'+L('Reserved','Réservé')+'</th><th>'+L('Incoming','En route')+'</th></tr>'+
+ Object.keys(C.INGREDIENTS).map(k=>{const inc=(S.incoming||[]).reduce((s,d)=>s+(d.items[k]||0),0);const av=C.available(S,k);
+  return '<tr><td>'+(fr()?C.INGREDIENTS[k].fr:C.INGREDIENTS[k].en)+'</td><td class="'+(av<=2?'warn':'')+'">'+(S.inventory[k]||0)+'</td><td>'+(S.reserved[k]||0)+'</td><td>'+inc+'</td></tr>';}).join('')+'</table>'+
+ '<div class="row"><button class="primary" id="goSupplier">'+L('Order from supplier','Commander au fournisseur')+'</button></div>');
+ $('goSupplier').onclick=openSupplier;}
+function openSupplier(){const langFr=S.settings.customerLang==='fr'||fr();
+ sheet('🚚 '+L('Supplier','Fournisseur'),
+ '<p class="sub">'+money(S.coins)+' • '+L('Delivery takes about 60 seconds. Choose any quantities.','Livraison en environ 60 secondes. Quantités libres.')+'</p>'+
+ '<div class="grid">'+Object.keys(C.INGREDIENTS).map(k=>'<div class="card"><h3>'+(fr()?C.INGREDIENTS[k].fr:C.INGREDIENTS[k].en)+'</h3><p>'+L('Stock','Stock')+' '+(S.inventory[k]||0)+' • '+money(C.INGREDIENTS[k].cost)+' '+L('each','chacun')+'</p>'+
+ '<span class="qty"><button data-dec="'+k+'">−</button><input id="sup-'+k+'" type="number" min="0" value="0" style="width:64px"><button data-inc="'+k+'">+</button></span></div>').join('')+'</div>'+
+ (langFr?'<h3>✍️ Écrivez votre commande en français</h3><p class="sub">Exemple : « Bonjour, je voudrais commander vingt portions de café et dix gobelets pour demain. » (validation par mots-clés, pas une note officielle)</p><textarea id="supplierText" placeholder="Bonjour, je voudrais commander…"></textarea>':'')+
+ '<div class="row"><button class="primary" id="sendSupplier">'+L('Send order','Envoyer la commande')+'</button></div><p id="supFeedback"></p>');
+ document.querySelectorAll('[data-inc]').forEach(b=>b.onclick=()=>{const i=$('sup-'+b.dataset.inc);i.value=+i.value+5;});
+ document.querySelectorAll('[data-dec]').forEach(b=>b.onclick=()=>{const i=$('sup-'+b.dataset.dec);i.value=Math.max(0,+i.value-5);});
+ $('sendSupplier').onclick=()=>{const items=Object.keys(C.INGREDIENTS).map(k=>({key:k,qty:+$('sup-'+k).value||0})).filter(i=>i.qty>0);
+  const fb=$('supFeedback');if(!items.length){fb.innerHTML='<span class="warn">'+L('Choose at least one item.','Choisissez au moins un produit.')+'</span>';return;}
+  if(langFr){S.langStats.writing++;S.langStats.attempts++;const chk=C.supplierTextCheck($('supplierText').value,items);
+   if(!chk.ok){S.mistakes.push({type:'supplier',missing:chk.missing,day:S.day});
+    fb.innerHTML='<span class="warn">✗ '+L('Your French order must mention: ','Votre commande doit mentionner : ')+chk.missing.map(k=>C.INGREDIENTS[k].fr).join(', ')+' — '+L('start with « Bonjour, je voudrais commander… »','commencez par « Bonjour, je voudrais commander… »')+'</span>';sfx('error');save();return;}
+   S.langStats.correct++;}
+  const res=C.supplierPurchase(S,items);const cost=res.cost;
+  if(!res.ok){fb.innerHTML='<span class="warn">'+L('Not enough coins or credit: ','Pas assez de pièces ou de crédit : ')+money(cost)+
+   L(' — order a smaller essential amount.',' — commandez une plus petite quantité essentielle.')+'</span>';return;}
+  if(res.credit)toast('🧾 '+L('Essential order on credit — learning continues!','Commande essentielle à crédit — on continue !'));
+  const obj={};items.forEach(i=>obj[i.key]=i.qty);
+  S.incoming=S.incoming||[];S.incoming.push({items:obj,eta:240});save();hud();closeSheet();
+  toast('🚚 '+L('Order sent! Delivery in ~60s','Commande envoyée ! Livraison ~60 s'));sfx('build');};}
+function openEmployees(){
+ const warn=C.salaryWarning(S,0);
+ sheet('👥 '+L('Staff — they help YOU','Employés — ils vous aident'),
+ '<p class="speech">🎓 <b>'+L('Staff help you — they never take your customers. You always talk, listen and take the order yourself. That is how you learn French.',
+   'Les employés vous aident — ils ne prennent jamais vos clients. Vous parlez, écoutez et prenez la commande vous-même.')+'</b></p>'+
+ '<p class="sub">'+L('Salary/day is for a full shift, paid at End Day only for hours worked. Send staff home any day to pay nothing that day.',
+   'Le salaire/jour est pour un quart complet, payé selon les heures travaillées. Renvoyez-les à la maison pour ne rien payer ce jour-là.')+
+ (warn.warn?' <span class="warn">⚠ '+L('Warning: full-shift salaries total ','Attention : salaires totaux ')+money(warn.dailySalary)+'/'+L('day','jour')+
+   (warn.recentProfit!==null?' — '+L('recent daily profit about ','bénéfice récent environ ')+money(warn.recentProfit):'')+'</span>':'')+'</p>'+
+ (S.employees.length?'<table><tr><th>'+L('Name','Nom')+'</th><th>'+L('Role','Rôle')+'</th><th>'+L('Salary/day','Salaire/jour')+'</th><th></th></tr>'+
+  S.employees.map((e,i)=>'<tr><td>'+esc(e.name)+(e.offToday?' 🏠':'')+'</td><td><select data-role="'+i+'">'+
+   C.STAFF_ROLES.map(r=>'<option value="'+r.id+'" '+(e.role===r.id?'selected':'')+'>'+r.id+'</option>').join('')+'</select></td><td>'+money(e.salaryPerShift)+'</td>'+
+   '<td><button data-home="'+i+'">'+(e.offToday?L('Bring back','Rappeler'):L('Send home today','Renvoyer aujourd’hui'))+'</button> <button data-fire="'+i+'">✕</button></td></tr>').join('')+'</table>'
+  :'<p>'+L('No staff yet — perfect for learning. Hire help only when production or cleaning slows you down.','Aucun employé — parfait pour apprendre.')+'</p>')+
+ (S.employees.length?'<div id="staffSpeak"></div>':'')+
+ '<h3>'+L('Hire support','Embaucher de l’aide')+'</h3><div class="grid">'+C.STAFF_ROLES.map(r=>'<div class="card"><h3>'+(fr()?r.fr:r.en)+'</h3><p>'+esc(r.support)+'</p><p><b>'+money(r.salaryPerShift)+' / '+L('day (full shift)','jour (quart complet)')+'</b></p><button data-hire="'+r.id+'">'+L('Hire','Embaucher')+'</button></div>').join('')+'</div>');
+ document.querySelectorAll('[data-hire]').forEach(b=>b.onclick=()=>{const role=C.staffRole(b.dataset.hire);
+  const w=C.salaryWarning(S,role.salaryPerShift);
+  if(w.warn&&!confirm(L('Warning: staff salaries would total ','Attention : les salaires totaliseraient ')+money(w.dailySalary)+'/'+L('day','jour')+
+    (w.recentProfit!==null?', '+L('but recent daily profit is about ','mais le bénéfice récent est environ ')+money(w.recentProfit):'')+
+    '. '+L('Hire anyway? You can send them home any day.','Embaucher quand même ?')))return;
+  S.employees.push({id:C.uid('emp'),name:C.pick(C.NAMES),role:role.id,salaryPerShift:role.salaryPerShift,experience:0,offToday:false});
+  save();sfx('build');openEmployees();toast('✓ '+L('Hired as support — customers are still yours!','Embauché en soutien — les clients restent à vous !'));});
+ document.querySelectorAll('[data-fire]').forEach(b=>b.onclick=()=>{S.employees.splice(+b.dataset.fire,1);save();openEmployees();});
+ document.querySelectorAll('[data-home]').forEach(b=>b.onclick=()=>{const e=S.employees[+b.dataset.home];e.offToday=!e.offToday;save();openEmployees();
+  toast(e.offToday?'🏠 '+e.name+' '+L('sent home — no salary today','renvoyé — aucun salaire aujourd’hui'):e.name+' '+L('back at work','de retour'));});
+ document.querySelectorAll('[data-role]').forEach(sel=>sel.onchange=()=>{const e=S.employees[+sel.dataset.role];
+  e.role=sel.value;e.salaryPerShift=C.staffRole(sel.value).salaryPerShift;save();openEmployees();});
+ // Staff instruction = speaking practice (mic only)
+ const ss=$('staffSpeak');
+ if(ss&&S.employees.length){const e0=C.activeStaff(S)[0]||S.employees[0];const lang=S.settings.customerLang;
+  const targets={barista:lang==='fr'?'Prépare deux cafés, s’il te plaît.':'Prepare two coffees, please.',
+   kitchen:lang==='fr'?'Prépare un sandwich, s’il te plaît.':'Prepare a sandwich, please.',
+   cleaner:lang==='fr'?'Nettoie la table, s’il te plaît.':'Clean the table, please.',
+   assistant:lang==='fr'?'Range le stock, s’il te plaît.':'Restock the shelves, please.'};
+  const target=targets[e0.role]||targets.assistant;
+  ss.innerHTML=speakingHTML('staff',target,lang,L('Speak an instruction to '+e0.name,'Dites une instruction à '+e0.name));
+  bindSpeaking('staff',{step:'staff',lang,target,onDone:result=>{
+    toast(result.score>=0.8?'✓ '+e0.name+': « '+L('Right away!','Tout de suite !')+' »'
+      :'◐ '+L('Practice recorded — clearer next time.','Pratique enregistrée.'));save();}});}}
+function openOnline(){S.onlineOrders=S.onlineOrders||[];const list=S.onlineOrders.filter(o=>o.state!=='done');
+ if(!S.placed.some(p=>p.type==='online_pickup')){sheet('📱 Online','<p>'+L('Buy the Online Pickup counter in Build → Infrastructure to receive written orders.','Achetez le comptoir de commandes en ligne dans Construire → Infrastructure.')+'</p>');return;}
+ sheet('📱 '+L('Online orders (reading practice)','Commandes en ligne (lecture)'),
+ list.length?list.map(o=>'<div class="card" style="margin:8px 0"><p class="speech">'+esc(o.msg)+'</p><p class="sub">'+o.state+'</p>'+
+  (o.state==='new'?'<button data-online="'+o.id+'" class="primary">'+L('Enter this order in POS','Entrer dans la caisse')+'</button>':'')+
+  (R.jobs.some(j=>j.customerId===o.id&&j.ready)?'<button data-serveOnline="'+o.id+'" class="primary">✓ '+L('Serve pickup','Servir')+'</button>':'')+'</div>').join('')
+ :'<p>'+L('No online orders yet. They arrive during the business day.','Aucune commande pour le moment.')+'</p>');
+ document.querySelectorAll('[data-online]').forEach(b=>b.onclick=()=>{const o=S.onlineOrders.find(x=>x.id===b.dataset.online);const cart=[];S.langStats.reading++;
+  o.speech=o.speech||{};o.attempts=o.attempts||0;
+  sheet('📱 '+o.name,'<p class="sub">'+L('Reading practice: read the French order yourself, then tap it into the POS. Full coins only if exactly as written.',
+    'Lecture : lisez la commande vous-même, puis entrez-la dans la caisse.')+'</p><div class="speech">'+esc(o.msg)+'</div>'+
+  '<div class="row"><button id="readAloud">🔊 '+L('Hear it','Écouter')+'</button></div>'+posHTML(cart)+
+  '<div class="row"><button class="primary" id="confirmOrder">✓ '+L('Send POS order','Envoyer la commande')+'</button></div><p id="posFeedback"></p>');
+  $('readAloud').onclick=()=>speak(o.msg,S.settings.customerLang);
+  const sendOnline=entered=>{
+   if(!C.reserve(S,entered)){$('posFeedback').innerHTML='<span class="warn">⚠ '+L('Out of stock — order supplies first.','Rupture de stock — commandez des produits.')+'</span>';return;}
+   o.state='preparing';o.channel='online';o.expectedOrder=JSON.parse(JSON.stringify(o.order));
+   o.deliveredLines=JSON.parse(JSON.stringify(entered));o.wait=0;
+   ensureStats();S.dayStats.conversations=(S.dayStats.conversations||0)+1;
+   startProduction(o,entered);save();closeSheet();toast('🧾 '+L('Online order in production','Commande en production'));};
+  bindPOS(cart,entered=>{ensureStats();S.dayStats.orders++;
+   if(!entered.length){$('posFeedback').innerHTML='<span class="warn">'+L('POS is empty.','La caisse est vide.')+'</span>';return;}
+   if(!C.linesMatch(o.order,entered)){o.attempts++;o.firstTry=false;
+     $('posFeedback').innerHTML='<span class="warn">✗ '+L('This does NOT match the written order. Fix it for full coins — or send anyway and coins will be cut with an explanation.',
+       'Cela ne correspond PAS à la commande écrite. Corrigez, ou envoyez quand même avec retrait expliqué.')+'</span>'+
+      '<div class="row"><button class="primary" id="fixOnlineBtn">'+L('Fix my POS order','Corriger')+'</button>'+
+      '<button class="danger" id="sendOnlineAnyway">'+L('Send anyway (coins will be cut)','Envoyer quand même')+'</button></div>';
+     $('fixOnlineBtn').onclick=()=>{$('posFeedback').innerHTML='<span class="sub">'+L('Re-read the message above carefully.','Relisez le message attentivement.')+'</span>';};
+     $('sendOnlineAnyway').onclick=()=>sendOnline(entered);sfx('error');return;}
+   o.firstTry=o.attempts===0;S.langStats.correct++;sendOnline(entered);});});
+ document.querySelectorAll('[data-serveOnline]').forEach(b=>b.onclick=()=>{
+  const j=R.jobs.find(x=>x.customerId===b.dataset.serveOnline);
+  const o=S.onlineOrders.find(x=>x.id===b.dataset.serveOnline);
+  if(!j||!o)return;o.speech=o.speech||{};const lang=S.settings.customerLang;
+  const phrase=servePhraseFor(o.expectedOrder||j.lines,lang);
+  sheet('📱 '+o.name,'<div class="speech">✓ '+L('Pickup ready: ','Commande prête : ')+esc(C.orderText(j.lines,lang))+'</div>'+
+   speakingHTML('oserve',phrase,lang,L('Speak to serve pickup & charge','Parlez pour servir et encaisser')));
+  bindSpeaking('oserve',{step:'serve',lang,target:phrase,
+   validate:heard=>validateServeAndPrice(heard,lang,o.expectedOrder||j.lines),
+   onDone:result=>{o.speech.serve=result;o.servedPhraseOwner=result.score>=0.4;
+     const bd=serveJob(j,true);showPayment(o,bd,openOnline);}});});}
+function dayReportHTML(r){const lg=r.learning||{};
+ return '<h3>🎓 '+L('Your French today','Votre français aujourd’hui')+'</h3><table>'+
+ '<tr><td>'+L('Conversations with customers','Conversations avec les clients')+'</td><td><b>'+(lg.conversations||0)+' / '+C.CONFIG.dailyLearningGoal+'</b> '+L('daily goal','objectif du jour')+'</td></tr>'+
+ '<tr><td>'+L('Speaking / Listening / Reading / Writing','Parler / Écouter / Lire / Écrire')+'</td><td>'+(lg.speaking||0)+' / '+(lg.listening||0)+' / '+(lg.reading||0)+' / '+(lg.writing||0)+'</td></tr>'+
+ '<tr><td>'+L('New words seen','Nouveaux mots')+'</td><td>'+(lg.newWords||0)+'</td></tr>'+
+ '<tr><td>'+L('Mistakes corrected','Erreurs corrigées')+'</td><td>'+(lg.mistakesCorrected||0)+'</td></tr>'+
+ '<tr><td>'+L('Learning bonus earned','Bonus d’apprentissage gagné')+'</td><td><b>'+money(lg.bonus||0)+'</b></td></tr></table>'+
+ (r.deductionTotal?'<h3>✂️ '+L('Coins cut today — and why','Pièces retirées aujourd’hui — et pourquoi')+'</h3><table>'+
+  Object.keys(r.deductions||{}).map(k=>'<tr><td>'+(PAY_LABELS[k]?L(PAY_LABELS[k][0],PAY_LABELS[k][1]):k)+
+   '</td><td style="text-align:right" class="warn">−'+money(r.deductions[k])+'</td></tr>').join('')+
+  '<tr><td><b>'+L('Total cut','Total retiré')+'</b></td><td style="text-align:right"><b>−'+money(r.deductionTotal)+'</b></td></tr></table>'+
+  '<p class="sub">'+L('Full coins only when the order is delivered exactly as expected and you speak clearly. Fix the top reason tomorrow!',
+   'Pièces complètes seulement si la commande est exactement comme prévu et que vous parlez clairement.')+'</p>'
+  :'<p class="good">⭐ '+L('No coins cut today — every order as expected!','Aucune pièce retirée aujourd’hui !')+'</p>')+
+ '<h3>☕ '+L('Business','Commerce')+'</h3><table>'+
+ '<tr><td>'+L('Opening balance','Solde d’ouverture')+'</td><td>'+money(r.opening)+'</td></tr>'+
+ '<tr><td>'+L('Collections (walk-in / drive / online)','Recettes')+'</td><td>'+money(r.revenue)+' ('+money(r.revWalk)+'/'+money(r.revDrive)+'/'+money(r.revOnline)+')</td></tr>'+
+ '<tr><td>'+L('Supplier purchases','Achats fournisseur')+'</td><td>'+money(r.purchases)+'</td></tr>'+
+ '<tr><td>'+L('Salaries','Salaires')+'</td><td>'+money(r.salaries)+'</td></tr>'+
+ '<tr><td>'+L('Utilities','Services publics')+'</td><td>'+money(r.utilities)+'</td></tr>'+
+ '<tr><td>'+L('Investments (build/equipment)','Investissements')+'</td><td>'+money(r.investments)+'</td></tr>'+
+ '<tr><td><b>'+L('Operating profit','Bénéfice d’exploitation')+'</b></td><td><b>'+money(r.profit)+'</b></td></tr>'+
+ '<tr><td><b>'+L('Closing balance','Solde de clôture')+'</b></td><td><b>'+money(r.closing)+'</b></td></tr>'+
+ '<tr><td>'+L('Customers arrived / served / left','Clients arrivés / servis / partis')+'</td><td>'+r.arrived+' / '+r.served+' / '+r.abandoned+'</td></tr>'+
+ '<tr><td>'+L('Order accuracy','Exactitude')+'</td><td>'+r.accuracy+'%</td></tr>'+
+ '<tr><td>'+L('Satisfaction','Satisfaction')+'</td><td>★ '+r.satisfaction+'</td></tr>'+
+ '<tr><td>'+L('Language practice (speak/listen/read/write)','Pratique de langue')+'</td><td>'+r.lang.speaking+'/'+r.lang.listening+'/'+r.lang.reading+'/'+r.lang.writing+'</td></tr>'+
+ '</table><p>💡 '+esc(r.recommendation)+'</p>';}
+function endDay(){ensureStats();const pending=R.jobs.length+R.customers.filter(c=>['queue','waitFood'].includes(c.state)).length;
+ if(pending&&!confirm(L(pending+' orders/customers are still pending. End the day anyway? Pending orders will be cancelled.',
+   pending+' commandes/clients en attente. Terminer quand même ?')))return;
+ R.jobs.forEach(j=>C.releaseReserved(S,j.lines));R.jobs=[];R.customers=[];R.cars=[];
+ const gameHours=Math.min(12,R.elapsed/900); // 900 game-sec = 1 simulated work hour; full shift = 7200
+ let salaries=0;C.activeStaff(S).forEach(e=>{const s=C.salaryFor(e,gameHours);salaries+=s;e.experience=(e.experience||0)+1;});
+ if(salaries)C.tx(S,'salary',-salaries,'Employee salaries');
+ const utilities=500+C.appeal(S)*20; C.tx(S,'utilities',-utilities,'Utilities');
+ const dayTx=S.ledger.filter(t=>t.day===S.day);
+ const sum=(kind,ch)=>dayTx.filter(t=>t.kind===kind&&(!ch||t.channel===ch)).reduce((s,t)=>s+t.amount,0);
+ const st=S.dayStats;const revenue=sum('sale');
+ const profit=revenue+sum('deduction')+sum('tip')+sum('learning')+sum('purchase')+sum('salary')+sum('utilities');
+ const sug=C.rushSuggestion({served:st.served,orders:st.orders,correct:st.correct,arrived:st.arrived,abandoned:st.abandoned,
+  satisfaction:st.served?st.satTotal/st.served:0});
+ const rec=st.abandoned>st.served?L('Too many customers left: add a machine, hire production/cleaning support, or lower rush tomorrow — customers always wait for you.',
+   'Trop de clients partis : ajoutez une machine, embauchez du soutien ou réduisez l’achalandage.')
+  :C.available(S,'coffee')<=2?L('Coffee is nearly out — order supplies before tomorrow.','Le café est presque épuisé — commandez avant demain.')
+  :sug>0?L('Great day! You can handle a higher rush level tomorrow.','Excellente journée ! Vous pouvez augmenter l’achalandage demain.')
+  :L('Steady day. Keep building appeal and stock.','Journée stable. Continuez à améliorer le café.');
+ const report={day:S.day,opening:st.opening,closing:S.coins,revenue,revWalk:sum('sale','walkin'),revDrive:sum('sale','drive'),revOnline:sum('sale','online'),
+  purchases:-sum('purchase'),salaries:-sum('salary'),utilities:-sum('utilities'),investments:-sum('investment'),profit,
+  arrived:st.arrived,served:st.served,abandoned:st.abandoned,accuracy:st.orders?Math.round(100*st.correct/Math.max(1,st.orders)):100,
+  satisfaction:st.served?(st.satTotal/st.served).toFixed(1):'—',lang:Object.assign({},S.langStats),recommendation:rec,rushSuggestion:sug,
+  deductions:Object.assign({},st.deductions||{}),deductionTotal:st.deductionTotal||0,
+  learning:{conversations:st.conversations||0,
+   speaking:S.langStats.speaking-(st.langStart?st.langStart.speaking:0),
+   listening:S.langStats.listening-(st.langStart?st.langStart.listening:0),
+   reading:S.langStats.reading-(st.langStart?st.langStart.reading:0),
+   writing:S.langStats.writing-(st.langStart?st.langStart.writing:0),
+   newWords:Math.max(0,Object.keys(S.vocab||{}).length-(st.vocabStart||0)),
+   mistakesCorrected:st.mistakesCorrected||0,bonus:st.learningBonus||0}};
+ S.reports.push(report);S.cumulativeProfit+=profit;S.day++;S.dayStats=null;R.started=false;R.paused=false;R.closeEntry=false;R.elapsed=0;
+ S.employees.forEach(e=>e.offToday=S.coins<0); // fresh day; negative balance -> staff stay home, no salary trap
+ if(report.served>=10&&S.level<10)S.level++;
+ save();hud();sfx('build');
+ sheet('📊 '+L('Day ','Jour ')+report.day+' — '+L('Results','Résultats'),dayReportHTML(report)+
+ '<div class="row">'+(sug!==0?'<button class="primary" id="applyRush">'+L('Set Rush to ','Achalandage niveau ')+Math.max(1,Math.min(5,S.rush+sug))+'</button>':'')+
+ '<button id="nextDayBtn">'+L('Prepare Day ','Préparer le jour ')+S.day+'</button></div>'+
+ '<p class="sub">'+L('Everything carries forward: coins, layout, inventory, staff and progress.','Tout est conservé : pièces, aménagement, inventaire, employés et progrès.')+'</p>');
+ const ar=$('applyRush');if(ar)ar.onclick=()=>{S.rush=Math.max(1,Math.min(5,S.rush+sug));save();hud();closeSheet();};
+ $('nextDayBtn').onclick=closeSheet;}
+function openReports(){sheet('📊 '+L('Reports & Ledger','Rapports'),
+ (S.reports.length?S.reports.slice().reverse().map(r=>'<h3>'+L('Day ','Jour ')+r.day+' — '+money(r.profit)+'</h3>'+dayReportHTML(r)).join('<hr>')
+ :'<p>'+L('Finish a business day to see your first report.','Terminez une journée pour voir votre premier rapport.')+'</p>')+
+ '<h3>'+L('Recent transactions','Transactions récentes')+'</h3><table>'+S.ledger.slice(-15).reverse().map(t=>'<tr><td>'+t.id+'</td><td>'+esc(t.label)+'</td><td>'+money(t.amount)+'</td></tr>').join('')+'</table>'+
+ '<h3>'+L('Vocabulary seen','Vocabulaire vu')+'</h3><p>'+Object.keys(S.vocab).map(w=>w+' ×'+S.vocab[w]).join(' • ')||'—'+'</p>');}
+function openSettings(){const st=S.settings;
+ sheet('⚙ '+L('Settings','Réglages'),
+ '<div class="row"><label>'+L('Interface','Interface')+' <select id="setLang"><option value="en" '+(st.lang==='en'?'selected':'')+'>English</option><option value="fr" '+(st.lang==='fr'?'selected':'')+'>Français</option></select></label>'+
+ '<label>'+L('Customers speak','Les clients parlent')+' <select id="setCust"><option value="en" '+(st.customerLang==='en'?'selected':'')+'>English</option><option value="fr" '+(st.customerLang==='fr'?'selected':'')+'>Français</option></select></label>'+
+ '<label>'+L('French level','Niveau de français')+' <select id="setDiff">'+['A1','A2','B1','B2'].map(d=>'<option '+(st.difficulty===d?'selected':'')+'>'+d+'</option>').join('')+'</select></label></div>'+
+ '<div class="row"><label><input type="checkbox" id="setSub" '+(st.subtitles?'checked':'')+'> '+L('Subtitles','Sous-titres')+'</label>'+
+ '<label><input type="checkbox" id="setHints" '+(st.hints?'checked':'')+'> '+L('Vocabulary hints','Indices de vocabulaire')+'</label>'+
+ '<label><input type="checkbox" id="setMusic" '+(st.music?'checked':'')+'> '+L('Music','Musique')+'</label>'+
+ '<label><input type="checkbox" id="setSfx" '+(st.sfx?'checked':'')+'> '+L('Sound effects','Effets sonores')+'</label></div>'+
+ '<div class="row"><label>'+L('Speech speed','Vitesse de parole')+' <input type="range" id="setRate" min="0.5" max="1.3" step="0.1" value="'+st.speechRate+'"></label>'+
+ '<label>'+L('Volume','Volume')+' <input type="range" id="setVol" min="0" max="1" step="0.1" value="'+st.volume+'"></label>'+
+ '<label>'+L('Graphics','Graphismes')+' <select id="setGfx">'+['low','medium','high'].map(g=>'<option '+(st.graphics===g?'selected':'')+'>'+g+'</option>').join('')+'</select></label>'+
+ '<label>Rush <select id="setRush">'+[1,2,3,4,5].map(r=>'<option '+(S.rush===r?'selected':'')+'>'+r+'</option>').join('')+'</select></label></div>'+
+ '<div class="row"><button class="primary" id="saveSettings">'+L('Save settings','Enregistrer')+'</button></div>'+
+ '<p class="speech">🎓 '+L('Learning-First: speaking means speaking — greet, confirm, price and serve by microphone only (no typing, no phrase chips). Full coins only if the order is delivered exactly as expected; every coin cut is explained. Writing stays for supplier orders.',
+  'Apprentissage d’abord : parler veut dire parler — micro seulement. Pièces complètes seulement si la commande est exactement comme prévu.')+'</p>'+
+ '<p class="sub">'+L('Internal scores are practice feedback only — not an official TCF/CEFR/CLB result.','Les scores internes sont de la pratique — pas un résultat officiel TCF/CECR/NCLC.')+'</p>');
+ $('saveSettings').onclick=()=>{st.lang=$('setLang').value;st.customerLang=$('setCust').value;st.difficulty=$('setDiff').value;
+  st.subtitles=$('setSub').checked;st.hints=$('setHints').checked;st.music=$('setMusic').checked;st.sfx=$('setSfx').checked;
+  st.speechRate=+$('setRate').value;st.volume=+$('setVol').value;st.graphics=$('setGfx').value;S.rush=+$('setRush').value;
+  save();hud();applyMusic();closeSheet();toast('✓');};}
+function openSave(){sheet('💾 '+L('Save & Backup','Sauvegarde'),
+ '<p class="sub">'+L('Progress auto-saves on this device. Export a backup file regularly — especially before updating or changing phones.',
+  'Progrès sauvegardé sur cet appareil. Exportez une copie régulièrement.')+'</p>'+
+ '<div class="row"><button class="primary" id="exportBtn">'+L('Export save file','Exporter la sauvegarde')+'</button>'+
+ '<label class="button"><input type="file" id="importFile" accept=".json,application/json" class="hidden"><button id="importBtn">'+L('Import save file','Importer')+'</button></label></div>'+
+ '<div class="row"><button id="saveExitBtn">'+L('Save & Exit (freeze simulation)','Sauvegarder et quitter')+'</button>'+
+ '<button class="danger" id="resetBtn">'+L('Reset game','Réinitialiser')+'</button></div>');
+ $('exportBtn').onclick=()=>{const blob=new Blob([C.exportSave(S)],{type:'application/json'});const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);a.download='bonjour-empire-save-day'+S.day+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);};
+ $('importBtn').onclick=()=>$('importFile').click();
+ $('importFile').onchange=e=>{const f=e.target.files[0];if(!f)return;f.text().then(txt=>{try{S=C.importSave(txt);R.customers=[];R.cars=[];R.jobs=[];R.started=!!S.activeDay;save();hud();closeSheet();toast('✓ '+L('Save imported','Sauvegarde importée'));}
+  catch(err){toast('✗ '+err.message);}});};
+ $('saveExitBtn').onclick=()=>{save();toast(L('Saved. You can close the app — nothing will change while you are away.','Sauvegardé. Fermez l’app — rien ne changera pendant votre absence.'));};
+ $('resetBtn').onclick=()=>{if(confirm(L('Delete all progress and start again?','Supprimer tout le progrès ?'))){localStorage.removeItem(SAVE_KEY);location.reload();}};}
+function applyMusic(){if(S&&S.settings.music)BEAudio.startMusic(S.settings.volume);else BEAudio.stopMusic();}
+/* ---------- day controls & dock ---------- */
+$('btnStartDay').onclick=()=>{BEAudio.unlock();ensureStats();
+ if(S.coins<0){S.employees.forEach(e=>e.offToday=true);
+  toast('🏠 '+L('Balance is negative: staff sent home today (no salary). Essential supplies can be ordered on credit. You serve customers and earn it back!',
+   'Solde négatif : employés à la maison aujourd’hui. Commandez l’essentiel à crédit.'));}
+ R.started=true;R.paused=false;R.closeEntry=false;R.elapsed=0;
+ R.spawnIn=C.CONFIG.firstCustomerGameSec;R.driveIn=90;R.onlineIn=150;S.event=C.rollEvent();
+ if(S.event.id!=='none')setTimeout(()=>toast('🎉 '+(fr()?S.event.fr:S.event.en)),600);save();hud();applyMusic();
+ toast('☕ '+L('Day '+S.day+' started — first customer soon!','Jour '+S.day+' commencé — premier client bientôt !'));sfx('bell');};
+$('btnPause').onclick=()=>{R.paused=!R.paused;hud();};
+$('btnCloseEntry').onclick=()=>{R.closeEntry=!R.closeEntry;hud();toast(R.closeEntry?L('Entry closed — finish current orders','Entrée fermée — terminez les commandes'):L('Entry reopened','Entrée rouverte'));};
+$('btnEndDay').onclick=endDay;
+$('btnSpeed').onclick=()=>{S.settings.speed=S.settings.speed>=4?1:S.settings.speed*2;save();hud();};
+$('btnSettings').onclick=openSettings;
+$('btnZoomIn').onclick=()=>R.cam.z=Math.min(1.9,R.cam.z*1.18);
+$('btnZoomOut').onclick=()=>R.cam.z=Math.max(0.45,R.cam.z/1.18);
+document.querySelectorAll('#dock button').forEach(b=>b.onclick=()=>{BEAudio.unlock();
+ ({build:()=>openBuild(),inventory:openInventory,supplier:openSupplier,employees:openEmployees,online:openOnline,quests:openQuests,reports:openReports,save:openSave})[b.dataset.panel]();});
+/* ---------- pointer: pan / pinch / tap ---------- */
+const pointers=new Map();let downAt=null,downPos=null,pinchD=0;
+function screenToTile(px,py){const z=R.cam.z;const dx=(px-W/2-R.cam.x)/(TW/2*z),dy=(py-H*0.16-R.cam.y)/(TH/2*z);
+ return {x:(dx+dy)/2,y:(dy-dx)/2};}
+cv.addEventListener('pointerdown',e=>{BEAudio.unlock();pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+ downAt=performance.now();downPos={x:e.clientX,y:e.clientY};
+ if(pointers.size===2){const p=[...pointers.values()];pinchD=Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y);}});
+cv.addEventListener('pointermove',e=>{if(!pointers.has(e.pointerId))return;const prev=pointers.get(e.pointerId);
+ pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+ if(pointers.size===2){const p=[...pointers.values()];const d=Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y);
+  if(pinchD)R.cam.z=Math.max(0.45,Math.min(1.9,R.cam.z*d/pinchD));pinchD=d;}
+ else if(downPos&&Math.hypot(e.clientX-downPos.x,e.clientY-downPos.y)>8){R.cam.x+=e.clientX-prev.x;R.cam.y+=e.clientY-prev.y;
+  R.cam.vx=e.clientX-prev.x;R.cam.vy=e.clientY-prev.y;}
+ const ht=screenToTile(e.clientX,e.clientY);R.hoverTile={x:Math.floor(ht.x),y:Math.floor(ht.y)};});
+function pointerUp(e){const wasTap=downPos&&performance.now()-downAt<400&&Math.hypot(e.clientX-downPos.x,e.clientY-downPos.y)<10;
+ pointers.delete(e.pointerId);if(wasTap)handleTap(e.clientX,e.clientY);downPos=null;}
+cv.addEventListener('pointerup',pointerUp);cv.addEventListener('pointercancel',e=>pointers.delete(e.pointerId));
+cv.addEventListener('wheel',e=>{e.preventDefault();R.cam.z=Math.max(0.45,Math.min(1.9,R.cam.z*(e.deltaY<0?1.1:0.9)));},{passive:false});
+function handleTap(px,py){if(!S)return;const t=screenToTile(px,py);
+ // people / cars first (generous tap radius in tile space)
+ const person=R.customers.filter(c=>['queue','waitFood','enter'].includes(c.state))
+   .sort((a,b)=>Math.hypot(a.x-t.x,a.y-t.y)-Math.hypot(b.x-t.x,b.y-t.y))[0];
+ if(person&&Math.hypot(person.x-t.x,person.y-t.y)<1.3){openCustomer(person);return;}
+ const car=R.cars.filter(c=>['queue','waitFood'].includes(c.state))
+   .sort((a,b)=>Math.hypot(a.x-t.x,a.y-t.y)-Math.hypot(b.x-t.x,b.y-t.y))[0];
+ if(car&&Math.hypot(car.x-t.x,car.y-t.y)<1.8){openCustomer(car);return;}
+ const tx=Math.floor(t.x),ty=Math.floor(t.y);
+ if(R.placing||R.moving){placeAt(tx,ty);return;}
+ const obj=S.placed.find(p=>p.x===tx&&p.y===ty);
+ if(obj){if(R.dirty[obj.uid]){delete R.dirty[obj.uid];toast('✨ '+L('Table cleaned','Table nettoyée'));sfx('ready');return;}openObject(obj);return;}
+ const counter=R.customers.find(c=>c.state==='queue')||R.cars.find(c=>c.state==='queue');
+ if(counter&&(tx===4||tx===5)&&ty===2)openCustomer(counter);}
+function placeAt(tx,ty){if(R.moving){const p=S.placed.find(x=>x.uid===R.moving);const v=C.placementValid(S,p.type,tx,ty,p.uid);
+  if(!v.ok){toast('✗ '+v.reason);sfx('error');return;}p.x=tx;p.y=ty;R.moving=null;save();sfx('build');toast('✓');return;}
+ const item=C.CATALOG.find(i=>i.id===R.placing.type);const v=C.placementValid(S,R.placing.type,tx,ty);
+ if(!v.ok){toast('✗ '+(v.reason==='pathway'?L('Keep the customer path clear','Gardez le passage libre'):v.reason));sfx('error');return;}
+ if(R.placing.cost>0){if(S.coins<R.placing.cost){toast('✗ '+L('Not enough coins','Pas assez de pièces'));R.placing=null;return;}
+  C.tx(S,'investment',-R.placing.cost,'Built '+R.placing.type);}
+ if(R.placing.storedIndex!==undefined)S.stored.splice(R.placing.storedIndex,1);
+ S.placed.push({uid:C.uid('obj'),type:R.placing.type,x:tx,y:ty,rot:0,buildLeft:item?item.build:0});
+ toast('🔨 '+(item?(fr()?item.fr:item.en):R.placing.type)+' ✓');sfx('build');R.placing=null;save();hud();}
+/* ---------- welcome / init ---------- */
+function showRecoveryNotice(){if(S&&S.recoveryNotice&&!S.recoveryNotice.shown){S.recoveryNotice.shown=true;save();
+ sheet('🎓 '+L('Welcome back — balance fixed','Bon retour — solde corrigé'),
+ '<p>'+L('Your balance had gone negative because staff salaries were too high for a learning game. That was a balance defect, not your fault.',
+   'Votre solde était négatif à cause de salaires trop élevés. C’était un défaut d’équilibre.')+'</p>'+
+ '<p><b>'+L('One-time learning grant: ','Subvention d’apprentissage unique : ')+money(S.recoveryNotice.grant)+'</b> — '+
+ L('your Day, café, staff, inventory and progress are all kept. Staff now only support you; every customer waits for you to talk and take the order. Salaries are lower, and you can send staff home any day.',
+   'votre jour, café, employés, inventaire et progrès sont conservés.')+'</p>'+
+ '<div class="row"><button class="primary" id="recoveryOk">'+L('Start learning','Commencer')+'</button></div>');
+ $('recoveryOk').onclick=closeSheet;return true;}return false;}
+function startGame(lang){if(!S){S=C.newState(lang);ensureStats();save();}$('welcome').classList.add('hidden');hud();applyMusic();
+ if(showRecoveryNotice())return;
+ toast(L('Welcome! Check stock, then press Start Day.','Bienvenue ! Vérifiez le stock, puis commencez la journée.'));}
+$('playEn').onclick=()=>startGame('en');$('playFr').onclick=()=>startGame('fr');
+if(!S)$('welcome').classList.remove('hidden');else{hud();showRecoveryNotice();}
+if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'||location.hostname==='127.0.0.1')){
+ navigator.serviceWorker.register('sw.js').catch(()=>{});}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)save();});
+addEventListener('beforeunload',save);
+window.__BE={get state(){return S;},R,openCustomer,openBuild,openSupplier,openEmployees,openQuests,openOnline,endDay,save,speakingHTML,showPayment};
+requestAnimationFrame(tick);
+})();
+
+</script>
+</body></html>
